@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Fünf Minuten Wissen</title>
+  <link>https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/</link>
+  <atom:link href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Allgemeinwissen in fünf Minuten: Geschichte, Weltraum, Natur, Technik und mehr. Komplett mit KI erstellt.</description>
+  <language>de-de</language>
+  <itunes:author>Fünf Minuten Wissen</itunes:author>
+  <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/cover.jpg"/>
+  <image><url>https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/cover.jpg</url><title>Fünf Minuten Wissen</title><link>https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/</link></image>
+  <itunes:category text="Education"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:block>Yes</itunes:block>
+
+ </channel>
+</rss>
