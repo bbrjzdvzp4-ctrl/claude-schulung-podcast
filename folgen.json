@@ -1,5 +1,16 @@
 [
  {
+  "nr": 16,
+  "titel": "Code lesen ohne Angst",
+  "kurz": "Was ein Terminal ist, wie du ein Python-Skript liest und wie du ein GitHub-Projekt prüfst, bevor du es installierst.",
+  "datum": "2026-11-30",
+  "datei": "folge-16.mp3",
+  "bytes": 3942573,
+  "dauer": 493,
+  "uebung": "Du baust dir eine Vorlage für den Code-Check, die du immer wieder benutzt. Schritt eins: Schreib in einem neuen Chat eine Anweisung, die jedes Skript für Einsteiger erklärt. Sie soll immer drei Fragen beantworten: Was liest es, was ändert oder löscht es, und was schickt es ins Internet? Schritt zwei: Lass Claude ein harmloses Python-Skript schreiben, das in einem Ordner nur zählt, wie viele Dateien darin liegen. Prüfe es mit deiner Anweisung. Schritt drei: Öffne auf deinem Raspberry Pi das Terminal, lege einen Testordner mit ein paar erfundenen Dateien an und starte das Skript dort. Schritt vier: Such dir auf GitHub ein kleines Projekt rund um deinen Drucker und prüfe Readme, letzte Änderung, Issues und Lizenz. Schritt fünf: Speichere deine Anweisung als Projekt-Anweisung oder als Skill. Dann hast du deinen Code-Check jederzeit griffbereit.",
+  "zusammenfassung": "Ein Terminal ist ein Fenster, in dem du deinem Rechner Befehle als Text gibst, und es fragt selten nach. Ein Python-Skript liest du von oben nach unten, mit den Werkzeugen, den Einstellungen und dann dem Ablauf. Bei jedem Skript zählen drei Fragen, nämlich was es liest, was es ändert oder löscht und was es verschickt. Ein Profi testet neue Skripte zuerst in einem Testordner mit Kopien und erst dann auf echten Daten. Bei einem GitHub-Projekt prüfst du vor dem Installieren Readme, letzte Änderung, offene Probleme und Lizenz."
+ },
+ {
   "nr": 15,
   "titel": "Agenten, die selbst klicken",
   "kurz": "Claude in Chrome und die Computer-Nutzung in Cowork: wie Agenten Webseiten und Programme bedienen, wie du Freigaben steuerst und wo die Gefahren liegen.",
