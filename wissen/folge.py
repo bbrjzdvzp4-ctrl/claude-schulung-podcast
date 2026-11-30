@@ -25,7 +25,7 @@ STIMME = "Laomedeia"
 STIL = ("A cheerful, curious female German podcast host telling a friend a fascinating fact. Lively and warm, natural "
         "conversational rhythm, clear and unhurried, a smile in the voice. Not a news anchor. Speak standard German.")
 BEHALTEN = 80            # so viele Folgen bleiben im Feed, aeltere werden geloescht (Speicherplatz bei GitHub)
-WOERTER = (560, 680)     # rund fuenf Minuten
+WOERTER = (820, 950)     # rund fuenf Minuten (Laomedeia spricht etwa 180 Woerter pro Minute)
 ANFANG = "Hallo und willkommen bei Fünf Minuten Wissen."
 GEBIETE = ["geschichte", "weltraum", "natur", "technik", "geografie", "koerper", "kultur", "sprache", "wirtschaft", "kurioses"]
 
@@ -63,6 +63,7 @@ def vertonen(skript, ziel, schluessel_json):
     src = open(os.path.join(REPO, "tts.py"), encoding="utf-8").read().rsplit("\nmain()", 1)[0]
     g = {"__name__": "tts"}
     exec(compile(src, "tts.py", "exec"), g)
+    g["STUECK_W"] = 1000   # ganze Folge in einer Anfrage, spart Kontingent
     cfg = json.load(open(schluessel_json, encoding="utf-8"))
     cfg = cfg.get("data", cfg)
     cfg.update({"schluessel": (cfg.get("schluessel") or "").strip(), "stimme": STIMME, "stil": STIL})

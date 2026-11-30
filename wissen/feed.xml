@@ -13,6 +13,17 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
-
+  <item>
+   <title>Warum ist das Meer salzig?</title>
+   <description><![CDATA[<p>Regen, Steine, Vulkane und ein riesiger Kochtopf: woher das Salz im Meer kommt.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Regen, Steine, Vulkane und ein riesiger Kochtopf: woher das Salz im Meer kommt.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-001.mp3" length="1633965" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-001</guid>
+   <pubDate>Mon, 30 Nov 2026 17:22:33 +0000</pubDate>
+   <itunes:duration>3:24</itunes:duration>
+   <itunes:episode>1</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-001.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
  </channel>
 </rss>
