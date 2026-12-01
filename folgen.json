@@ -70,24 +70,24 @@
   "titel": "Claude Code zum Abnerden",
   "kurz": "Spezial: Was Claude Code ist, vier Bastelprojekte für Raspberry Pi, 3D-Druck und Büro, und wie Profis mit Plan-Modus und Sicherungspunkten arbeiten.",
   "datum": "2026-11-20",
-  "datei": "folge-11-f2.mp3",
-  "bytes": 3631341,
-  "dauer": 454,
+  "datei": "folge-11-f3.mp3",
+  "fassung": 3,
+  "bytes": 3679533,
+  "dauer": 460,
   "uebung": "Du brauchst dafür noch kein Claude Code, nur den normalen Chat. Am Ende hast du einen Projekt-Steckbrief, den du später direkt an Claude Code gibst. Schritt eins: Such dir eines der vier Projekte aus oder nimm dein eigenes. Schritt zwei: Schreib im Chat: Interview mich zu meinem Projekt, bis du Ziel, Geräte und meinen Wissensstand kennst. Schritt drei: Lass daraus einen Steckbrief schreiben, mit Ziel, Geräten und einem ersten ganz kleinen Schritt. Schritt vier: Bitte um einen Plan in fünf Schritten, so wie ihn Claude Code im Plan-Modus machen würde. Schritt fünf: Speichere Steckbrief und Plan als Textdatei in einem neuen Ordner namens Bastelprojekte.",
-  "zusammenfassung": "Claude Code ist ein Agent, der in einem Ordner auf deinem Rechner selbst Dateien ändert und Befehle ausführt. Im Chat hast du die Hände, bei Claude Code greift der Kollege selbst zum Werkzeug und fragt vorher. Gute Einstiegsprojekte sind eine Statusseite für den Raspberry Pi, Druckteile per Code und ein kleines Werkzeug fürs Büro. Profis starten im Plan-Modus, gehen in kleinen Schritten und setzen nach jedem Erfolg einen Sicherungspunkt mit Git. Lies jede Rückfrage von Claude Code und übe erst dort, wo nichts Wichtiges kaputtgehen kann.",
-  "fassung": 2
+  "zusammenfassung": "Claude Code ist ein Agent, der in einem Ordner auf deinem Rechner selbst Dateien ändert und Befehle ausführt. Im Chat hast du die Hände, bei Claude Code greift der Kollege selbst zum Werkzeug und fragt vorher. Gute Einstiegsprojekte sind eine Statusseite für den Raspberry Pi, Druckteile per Code und ein kleines Werkzeug fürs Büro. Profis starten im Plan-Modus, gehen in kleinen Schritten und setzen nach jedem Erfolg einen Sicherungspunkt mit Git. Lies jede Rückfrage von Claude Code und übe erst dort, wo nichts Wichtiges kaputtgehen kann."
  },
  {
   "nr": 10,
   "titel": "Skills selbst bauen",
   "kurz": "Was Skills sind, wie sie sich von Projekten unterscheiden und wie du deinen ersten eigenen Skill baust und sicher nutzt.",
   "datum": "2026-11-20",
-  "datei": "folge-10-f2.mp3",
-  "bytes": 3617325,
-  "dauer": 452,
+  "datei": "folge-10-f3.mp3",
+  "fassung": 3,
+  "bytes": 3788013,
+  "dauer": 473,
   "uebung": "Am Ende hast du deinen ersten eigenen Skill, den du im Büro immer wieder nutzt. Schritt eins: Prüfe in den Einstellungen, ob das Ausführen von Code eingeschaltet ist. Schritt zwei: Öffne einen neuen Chat und schreib: Hilf mir, einen Skill für freundliche Antworten auf Mieteranfragen zu bauen. Stell mir Fragen, bis du meinen Stil kennst. Schritt drei: Beantworte die Fragen und lass dir den fertigen Skill als Zip-Datei geben. Schritt vier: Lade ihn im Bereich Skills hoch und schalte ihn ein. Schritt fünf: Teste ihn in einem neuen Chat mit zwei erfundenen Anfragen, einer zu einem tropfenden Wasserhahn und einer zu lauten Nachbarn.",
-  "zusammenfassung": "Ein Skill ist ein Ordner mit Anweisungen, den Claude nur dann lädt, wenn er zur Aufgabe passt. Das unterscheidet ihn vom Projekt, dessen Wissen in jedem Chat immer da ist. Deinen eigenen Skill lässt du dir von Claude im Gespräch bauen und lädst ihn als Zip-Datei hoch. Ein guter Skill hat genau einen Zweck und eine Beschreibung, die klar sagt, wann er passt. Fremde Skills nutzt du nur aus vertrauenswürdigen Quellen und schaust vorher hinein.",
-  "fassung": 2
+  "zusammenfassung": "Ein Skill ist ein Ordner mit Anweisungen, den Claude nur dann lädt, wenn er zur Aufgabe passt. Das unterscheidet ihn vom Projekt, dessen Wissen in jedem Chat immer da ist. Deinen eigenen Skill lässt du dir von Claude im Gespräch bauen und lädst ihn als Zip-Datei hoch. Ein guter Skill hat genau einen Zweck und eine Beschreibung, die klar sagt, wann er passt. Fremde Skills nutzt du nur aus vertrauenswürdigen Quellen und schaust vorher hinein."
  },
  {
   "nr": 9,
