@@ -1,5 +1,16 @@
 [
  {
+  "nr": 17,
+  "titel": "Chat oder Claude Code?",
+  "kurz": "Wann sich Claude Code lohnt und wann der Chat reicht, plus der wichtigste Profi-Trick: ein Prüfschritt, der nur bestanden oder durchgefallen kennt.",
+  "datum": "2026-12-01",
+  "datei": "folge-17.mp3",
+  "bytes": 4609581,
+  "dauer": 576,
+  "uebung": "Du baust dir eine Vorlage für den Werkzeug-Check und einen Prüfschritt für dein erstes Projekt. Schritt eins: Schreib drei Aufgaben auf, die dich gerade beschäftigen, zwei aus dem Büro und eine aus der Werkstatt. Schritt zwei: Bitte Claude im Chat, jede Aufgabe einem Werkzeug zuzuordnen, also Chat, Cowork oder Claude Code, jeweils mit einem Satz Begründung. Schritt drei: Nimm die Aufgabe, die bei Claude Code gelandet ist, und schreib drei Sätze, woran du ein gutes Ergebnis erkennst. Jeder Satz muss sich mit bestanden oder durchgefallen beantworten lassen. Schritt vier: Lass Claude daraus eine Startanweisung für Claude Code schreiben. Sie soll enden mit: Zeig mir als Beweis den Befehl und seine Ausgabe. Schritt fünf: Speichere Anweisung und Prüfschritt in deinem Ordner Bastelprojekte, gleich neben dem Steckbrief aus Folge elf.",
+  "zusammenfassung": "Ist das Ergebnis ein Text, nimmst du den Chat, ist es ein Programm, das laufen muss, nimmst du Claude Code. Für Büroarbeit mit Dateien liegt Cowork in der Mitte zwischen beiden. Der wichtigste Profi-Trick ist ein Prüfschritt, der nur bestanden oder durchgefallen kennt. Verlange immer den Befehl und seine Ausgabe als Beweis, nicht nur die Aussage, dass alles geklappt hat. Leere das Gespräch zwischen fremden Aufgaben und starte nach zwei gescheiterten Korrekturen lieber neu."
+ },
+ {
   "nr": 16,
   "titel": "Code lesen ohne Angst",
   "kurz": "Was ein Terminal ist, wie du ein Python-Skript liest und wie du ein GitHub-Projekt prüfst, bevor du es installierst.",
