@@ -118,8 +118,8 @@ Das Wichtigste: Die Dateiendung verrät das Format, und das Format entscheidet, 
 Deine Übung: Du brauchst dafür noch kein Claude Code, nur den normalen Chat. Am Ende hast du einen Projekt-Steckbrief, den du später direkt an Claude Code gibst. Schritt eins: Such dir eines der vier Projekte aus oder nimm dein eigenes. Schritt zwei: Schreib im Chat: Interview mich zu meinem Projekt, bis du Ziel, Geräte und meinen Wissensstand kennst. Schritt drei: Lass daraus einen Steckbrief schreiben, mit Ziel, Geräten und einem ersten ganz kleinen Schritt. Schritt vier: Bitte um einen Plan in fünf Schritten, so wie ihn Claude Code im Plan-Modus machen würde. Schritt fünf: Speichere Steckbrief und Plan als Textdatei in einem neuen Ordner namens Bastelprojekte.
 
 Das Wichtigste: Claude Code ist ein Agent, der in einem Ordner auf deinem Rechner selbst Dateien ändert und Befehle ausführt. Im Chat hast du die Hände, bei Claude Code greift der Kollege selbst zum Werkzeug und fragt vorher. Gute Einstiegsprojekte sind eine Statusseite für den Raspberry Pi, Druckteile per Code und ein kleines Werkzeug fürs Büro. Profis starten im Plan-Modus, gehen in kleinen Schritten und setzen nach jedem Erfolg einen Sicherungspunkt mit Git. Lies jede Rückfrage von Claude Code und übe erst dort, wo nichts Wichtiges kaputtgehen kann.</itunes:summary>
-   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-11.mp3" length="3631341" type="audio/mpeg"/>
-   <guid isPermaLink="false">claude-schulung-folge-11</guid>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-11-f2.mp3" length="3631341" type="audio/mpeg"/>
+   <guid isPermaLink="false">claude-schulung-folge-11-f2</guid>
    <pubDate>Fri, 20 Nov 2026 04:41:00 +0000</pubDate>
    <itunes:duration>7:34</itunes:duration>
    <itunes:episode>11</itunes:episode>
@@ -134,8 +134,8 @@ Das Wichtigste: Claude Code ist ein Agent, der in einem Ordner auf deinem Rechne
 Deine Übung: Am Ende hast du deinen ersten eigenen Skill, den du im Büro immer wieder nutzt. Schritt eins: Prüfe in den Einstellungen, ob das Ausführen von Code eingeschaltet ist. Schritt zwei: Öffne einen neuen Chat und schreib: Hilf mir, einen Skill für freundliche Antworten auf Mieteranfragen zu bauen. Stell mir Fragen, bis du meinen Stil kennst. Schritt drei: Beantworte die Fragen und lass dir den fertigen Skill als Zip-Datei geben. Schritt vier: Lade ihn im Bereich Skills hoch und schalte ihn ein. Schritt fünf: Teste ihn in einem neuen Chat mit zwei erfundenen Anfragen, einer zu einem tropfenden Wasserhahn und einer zu lauten Nachbarn.
 
 Das Wichtigste: Ein Skill ist ein Ordner mit Anweisungen, den Claude nur dann lädt, wenn er zur Aufgabe passt. Das unterscheidet ihn vom Projekt, dessen Wissen in jedem Chat immer da ist. Deinen eigenen Skill lässt du dir von Claude im Gespräch bauen und lädst ihn als Zip-Datei hoch. Ein guter Skill hat genau einen Zweck und eine Beschreibung, die klar sagt, wann er passt. Fremde Skills nutzt du nur aus vertrauenswürdigen Quellen und schaust vorher hinein.</itunes:summary>
-   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-10.mp3" length="3617325" type="audio/mpeg"/>
-   <guid isPermaLink="false">claude-schulung-folge-10</guid>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-10-f2.mp3" length="3617325" type="audio/mpeg"/>
+   <guid isPermaLink="false">claude-schulung-folge-10-f2</guid>
    <pubDate>Fri, 20 Nov 2026 04:40:00 +0000</pubDate>
    <itunes:duration>7:32</itunes:duration>
    <itunes:episode>10</itunes:episode>
@@ -150,10 +150,10 @@ Das Wichtigste: Ein Skill ist ein Ordner mit Anweisungen, den Claude nur dann l�
 Deine Übung: Am Ende hast du eine Vorlage für deinen Wochenstart. Schritt eins: Verbinde in den Einstellungen deinen privaten Kalender als Konnektor. Schritt zwei: Öffne einen neuen Chat und prüfe über das Pluszeichen, ob der Kalender eingeschaltet ist. Schritt drei: Schreib: Zeig mir alle Termine der nächsten sieben Tage, sortiert nach Tagen, und markiere Tage mit mehr als drei Terminen. Schritt vier: Prüf die Antwort gegen deinen Kalender. Stimmt alles? Schritt fünf: Speichere die Anweisung als Textdatei mit dem Namen Wochenstart. Wenn du magst, trägst du sie auch in die Anweisungen eines Projekts ein.
 
 Das Wichtigste: Ein Konnektor ist eine Verbindung, über die Claude in andere Programme schaut oder dort etwas erledigt. MCP ist die gemeinsame Regel dafür, wie eine Steckdosennorm für KI-Programme. Pro Chat schaltest du Konnektoren über das Pluszeichen ein oder aus. Fang mit Lesen an und erlaube Schreiben erst, wenn du Claude vertraust. Echte Mieterdaten und versteckte Anweisungen in Mails sind die zwei großen Risiken, also bleib wachsam.</itunes:summary>
-   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-09.mp3" length="3626064" type="audio/mpeg"/>
-   <guid isPermaLink="false">claude-schulung-folge-09</guid>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-09-f2.mp3" length="3749805" type="audio/mpeg"/>
+   <guid isPermaLink="false">claude-schulung-folge-09-f2</guid>
    <pubDate>Fri, 20 Nov 2026 04:39:00 +0000</pubDate>
-   <itunes:duration>7:33</itunes:duration>
+   <itunes:duration>7:49</itunes:duration>
    <itunes:episode>9</itunes:episode>
    <itunes:explicit>false</itunes:explicit>
   </item>
@@ -214,8 +214,8 @@ Das Wichtigste: Ein Artefakt ist ein eigenständiges Ergebnis, das Claude neben 
 Deine Übung: Öffne in Claude die Einstellungen zum Datenschutz und entscheide bewusst, ob deine Chats fürs Training genutzt werden dürfen. Leg eine Textdatei „Platzhalter-Liste“ an: Personen heißen Mieter A, Mieterin B, Eigentümer C, Objekte Objekt eins, Objekt zwei, Wohnungen Einheit plus Nummer; Beträge bleiben, Kontodaten und Telefonnummern fliegen raus. Bereinige eine erfundene Mieteranfrage nach dieser Liste und lass im Projekt „Hausverwaltung Schreibbüro“ einen Antwortbrief schreiben. Leg die Platzhalter-Liste ins Projektwissen und ergänze die Anweisungen um: „Nutze immer die Platzhalter aus der Liste und frag nie nach echten Namen.“
 
 Das Wichtigste: Alles, was du in einen Chat schreibst oder hochlädst, geht an Anthropic und wird dort verarbeitet und gespeichert. In den privaten Tarifen entscheidest du in den Datenschutz-Einstellungen, ob deine Chats fürs Training genutzt werden, und davon hängt ab, ob sie dreißig Tage oder bis zu fünf Jahre aufbewahrt werden. Für echte personenbezogene Daten in der Firma braucht es einen Geschäftstarif mit Vertrag zur Auftragsverarbeitung und die Zustimmung eurer Verantwortlichen. Ein eigener Rechner oder ein abgeschotteter Bereich macht die Nutzung nicht automatisch datenschutzkonform, weil die Daten trotzdem rausgehen. Der einfachste und wirksamste Hebel ist, Namen und Daten vor dem Senden durch Platzhalter zu ersetzen.</itunes:summary>
-   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-05.mp3" length="4065261" type="audio/mpeg"/>
-   <guid isPermaLink="false">claude-schulung-folge-05</guid>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-05-f2.mp3" length="4065261" type="audio/mpeg"/>
+   <guid isPermaLink="false">claude-schulung-folge-05-f2</guid>
    <pubDate>Tue, 17 Nov 2026 04:35:00 +0000</pubDate>
    <itunes:duration>8:28</itunes:duration>
    <itunes:episode>5</itunes:episode>
@@ -230,8 +230,8 @@ Das Wichtigste: Alles, was du in einen Chat schreibst oder hochlädst, geht an A
 Deine Übung: Lege ein Projekt „Hausverwaltung Schreibbüro“ an. Schreib fünf bis acht Sätze Projekt-Anweisungen (wer du bist, Ton der Briefe, Länge der Antworten, bei Unklarheiten zuerst nachfragen). Lege eine Vorlage mit erfundenen Daten ins Projektwissen, zum Beispiel deine Mieteranfrage-Vorlage aus Folge 2. Starte im Projekt einen neuen Chat mit nur einem Satz (etwa: Mieterin aus dem dritten Stock meldet, dass die Heizung nicht warm wird) und prüfe, ob der Stil sofort passt. Schau zum Schluss in den Einstellungen nach, was im Gedächtnis über dich steht, und lösche einen falschen Eintrag.
 
 Das Wichtigste: Jeder neue Chat beginnt bei null, Projekte und Gedächtnis sorgen dafür, dass du nicht immer alles neu erklären musst. Ein Projekt ist ein Aktenordner mit Anweisungen, die in jedem Chat gelten, und mit Projektwissen, also Dokumenten, auf die alle Chats zugreifen. Chats im selben Projekt sehen einander nicht, was dauerhaft gelten soll, gehört in die Anweisungen oder ins Projektwissen. Das Gedächtnis ist ein Notizbuch, das Claude nebenbei führt, und du kannst es jederzeit ansehen, ändern, pausieren oder mit einem Inkognito-Chat umgehen. Projektwissen und Gedächtnis werden bei Anthropic gespeichert, deshalb gehören echte persönliche Daten dort nicht hinein.</itunes:summary>
-   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-04.mp3" length="4008045" type="audio/mpeg"/>
-   <guid isPermaLink="false">claude-schulung-folge-04</guid>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-04-f2.mp3" length="4008045" type="audio/mpeg"/>
+   <guid isPermaLink="false">claude-schulung-folge-04-f2</guid>
    <pubDate>Mon, 16 Nov 2026 04:34:00 +0000</pubDate>
    <itunes:duration>8:21</itunes:duration>
    <itunes:episode>4</itunes:episode>
@@ -246,8 +246,8 @@ Das Wichtigste: Jeder neue Chat beginnt bei null, Projekte und Gedächtnis sorge
 Deine Übung: Mach ein Foto von etwas, das gerade herumliegt (misslungener Druck, Raspberry Pi mit Kabeln, handschriftliche Notiz), gib es Claude und bitte um eine Beschreibung oder Einschätzung. Führe das Gespräch mindestens drei Runden weiter, jeweils mit einer konkreten Rückmeldung (kürzer, einfacher, als Schritt-für-Schritt-Liste), und lass dir zum Schluss alles zusammenfassen. Achte darauf, wie sich die Antwort mit jeder Runde verändert.
 
 Das Wichtigste: Die erste Antwort von Claude ist ein Entwurf, den du durch Nachhaken Schritt für Schritt verbesserst. Sag konkret, was dich stört und was gut ist, und frag ruhig nach mehreren Varianten. Du kannst deine eigene Nachricht bearbeiten oder eine Antwort neu erzeugen lassen, statt gegen einen schiefen Anfang anzuschreiben. Ein Thema, ein Chat, und lange Gespräche lässt du zusammenfassen und in einem neuen Chat fortsetzen. Mit Fotos und Dateien zeigst du Claude, worum es geht, prüfst die Ergebnisse aber selbst und lädst keine echten persönlichen Daten hoch.</itunes:summary>
-   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-03.mp3" length="4096941" type="audio/mpeg"/>
-   <guid isPermaLink="false">claude-schulung-folge-03</guid>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-03-f2.mp3" length="4096941" type="audio/mpeg"/>
+   <guid isPermaLink="false">claude-schulung-folge-03-f2</guid>
    <pubDate>Fri, 13 Nov 2026 04:33:00 +0000</pubDate>
    <itunes:duration>8:32</itunes:duration>
    <itunes:episode>3</itunes:episode>
@@ -262,8 +262,8 @@ Das Wichtigste: Die erste Antwort von Claude ist ein Entwurf, den du durch Nachh
 Deine Übung: Nimm eine wiederkehrende Aufgabe, etwa die Antwort auf eine Mieteranfrage wegen eines tropfenden Wasserhahns. Schreib erst einen Ein-Satz-Prompt, dann einen mit Ziel, Kontext, Format und kurzem Beispiel (erfundene Daten) und dem Satz „Wenn dir etwas fehlt, frag mich zuerst“. Vergleiche beide Ergebnisse und speichere den guten Prompt als Vorlage in einer Textdatei.
 
 Das Wichtigste: Ein Prompt ist deine Anfrage an Claude, und je weniger Claude raten muss, desto besser wird das Ergebnis. Ein guter Prompt hat vier Bausteine: Ziel, Kontext, Format und Beispiele. Nenne auch das Warum hinter deinen Wünschen, dann versteht Claude deine Absicht und entscheidet klüger. Lass Claude bei Unklarheiten zuerst zurückfragen und trenne deine Anweisung deutlich vom eingefügten Material. Gute Prompts für wiederkehrende Aufgaben speicherst du als Vorlage, damit du sie immer wieder nutzen kannst.</itunes:summary>
-   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-02.mp3" length="3846381" type="audio/mpeg"/>
-   <guid isPermaLink="false">claude-schulung-folge-02</guid>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-02-f2.mp3" length="3846381" type="audio/mpeg"/>
+   <guid isPermaLink="false">claude-schulung-folge-02-f2</guid>
    <pubDate>Wed, 11 Nov 2026 04:32:00 +0000</pubDate>
    <itunes:duration>8:01</itunes:duration>
    <itunes:episode>2</itunes:episode>
@@ -278,8 +278,8 @@ Das Wichtigste: Ein Prompt ist deine Anfrage an Claude, und je weniger Claude ra
 Deine Übung: Stell Claude eine Frage aus deinem Fachgebiet, deren Antwort du genau kennst, und prüfe sie kritisch. Frag dann ein zweites Mal mit mehr Zusammenhang (wer du bist, wofür, wie ausführlich) und vergleiche beide Antworten.
 
 Das Wichtigste: Claude ist ein Sprachmodell, das an riesigen Textmengen gelernt hat, sinnvoll weiterzuschreiben. Es ist stark beim Formulieren, Erklären, Strukturieren und mit Werkzeugen beim Suchen, Rechnen und Bauen. Es kann halluzinieren, deshalb prüfst du Wichtiges nach oder lässt Quellen nennen. Claude kennt dich und deine Firma nur so gut, wie du es ihm erklärst. Echte personenbezogene Daten gehören erst hinein, wenn klar ist, was erlaubt ist.</itunes:summary>
-   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-01.mp3" length="3574509" type="audio/mpeg"/>
-   <guid isPermaLink="false">claude-schulung-folge-01</guid>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/folgen/folge-01-f2.mp3" length="3574509" type="audio/mpeg"/>
+   <guid isPermaLink="false">claude-schulung-folge-01-f2</guid>
    <pubDate>Tue, 10 Nov 2026 04:31:00 +0000</pubDate>
    <itunes:duration>7:27</itunes:duration>
    <itunes:episode>1</itunes:episode>

@@ -4,7 +4,7 @@ teile.json (optional) liefert die Felder uebung und zusammenfassung fuer die Fol
 Kopiert die MP3 nach REPO-ORDNER/folgen/folge-XX.mp3, pflegt REPO-ORDNER/folgen.json und schreibt REPO-ORDNER/feed.xml.
 Letzte Ausgabezeile: "FEED OK: n Folgen".
 """
-import json, os, shutil, subprocess, sys
+import hashlib, json, os, shutil, subprocess, sys
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
@@ -13,19 +13,31 @@ BASIS = "https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/"
 repo, mp3, nr, titel, kurz, datum = sys.argv[1:7]
 teile = json.load(open(sys.argv[7], encoding="utf-8")) if len(sys.argv) > 7 and os.path.exists(sys.argv[7]) else {}
 nr = int(nr)
-name = f"folge-{nr:02d}.mp3"
 os.makedirs(os.path.join(repo, "folgen"), exist_ok=True)
-ziel = os.path.join(repo, "folgen", name)
-if os.path.abspath(mp3) != os.path.abspath(ziel):
-    shutil.copyfile(mp3, ziel)
-dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", ziel],
-                             capture_output=True, text=True).stdout.strip())
-
 liste_pfad = os.path.join(repo, "folgen.json")
 liste = json.load(open(liste_pfad, encoding="utf-8")) if os.path.exists(liste_pfad) else []
 alt = next((f for f in liste if f["nr"] == nr), {})
+
+def md5(p):
+    return hashlib.md5(open(p, "rb").read()).hexdigest() if os.path.exists(p) else ""
+
+# Neue Tonfassung einer bestehenden Folge bekommt einen neuen Dateinamen und eine neue guid,
+# sonst behaelt Apple Podcasts die alte, schon geladene Datei.
+fassung = alt.get("fassung", 1)
+alt_pfad = os.path.join(repo, "folgen", alt["datei"]) if alt else ""
+if alt and md5(mp3) != md5(alt_pfad):
+    fassung += 1
+name = f"folge-{nr:02d}.mp3" if fassung == 1 else f"folge-{nr:02d}-f{fassung}.mp3"
+ziel = os.path.join(repo, "folgen", name)
+if os.path.abspath(mp3) != os.path.abspath(ziel):
+    shutil.copyfile(mp3, ziel)
+if alt_pfad and os.path.abspath(alt_pfad) != os.path.abspath(ziel) and os.path.exists(alt_pfad):
+    os.remove(alt_pfad)
+dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", ziel],
+                             capture_output=True, text=True).stdout.strip())
+
 liste = [f for f in liste if f["nr"] != nr]
-liste.append({"nr": nr, "titel": titel, "kurz": kurz, "datum": datum, "datei": name,
+liste.append({"nr": nr, "titel": titel, "kurz": kurz, "datum": datum, "datei": name, "fassung": fassung,
               "bytes": os.path.getsize(ziel), "dauer": round(dauer),
               "uebung": teile.get("uebung", alt.get("uebung", "")),
               "zusammenfassung": teile.get("zusammenfassung", alt.get("zusammenfassung", ""))})
@@ -61,7 +73,7 @@ for f in liste:
    <content:encoded><![CDATA[{notizen(f)}]]></content:encoded>
    <itunes:summary>{escape(klartext(f))}</itunes:summary>
    <enclosure url="{BASIS}folgen/{f['datei']}" length="{f['bytes']}" type="audio/mpeg"/>
-   <guid isPermaLink="false">claude-schulung-folge-{f['nr']:02d}</guid>
+   <guid isPermaLink="false">claude-schulung-folge-{f['nr']:02d}{'' if f.get('fassung', 1) == 1 else '-f' + str(f['fassung'])}</guid>
    <pubDate>{format_datetime(pub)}</pubDate>
    <itunes:duration>{d // 60}:{d % 60:02d}</itunes:duration>
    <itunes:episode>{f['nr']}</itunes:episode>
