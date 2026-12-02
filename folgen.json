@@ -1,5 +1,17 @@
 [
  {
+  "nr": 18,
+  "titel": "Welches Modell wofür",
+  "kurz": "Haiku, Sonnet, Opus und Fable im Vergleich: was sie können, was sie dein Kontingent kosten und drei einfache Faustregeln für die Wahl.",
+  "datum": "2026-12-02",
+  "datei": "folge-18.mp3",
+  "fassung": 1,
+  "bytes": 4015917,
+  "dauer": 502,
+  "uebung": "Du baust dir einen Modell-Spickzettel, den du behältst. Schritt eins: Such dir zwei Aufgaben aus, eine leichte und eine schwere, beide mit erfundenen Daten. Zum Beispiel eine kurze Antwort an einen Handwerker und die Prüfung einer verzwickten Excel-Formel. Schritt zwei: Gib beide Aufgaben mit genau derselben Anweisung einmal an Sonnet und einmal an Opus. Den Wechsel machst du im Modellwähler. Schritt drei: Vergleiche die vier Antworten. Wo merkst du einen Unterschied, und wo nicht? Schritt vier: Bitte Claude, aus deinen Beobachtungen einen Spickzettel mit fünf Zeilen zu schreiben. Jede Zeile nennt eine Art von Aufgabe und das passende Modell. Schritt fünf: Speichere den Spickzettel in deinem Ordner Bastelprojekte, gleich neben der Startanweisung aus der letzten Folge.",
+  "zusammenfassung": "Claude ist eine Familie aus Haiku, Sonnet, Opus und Fable, vom schnellen Akkuschrauber bis zur schweren Maschine. Im Abo verbraucht ein stärkeres Modell dein Kontingent schneller, und Fable kostet im Tarif Pro extra. Billiger pro Token heißt nicht billiger pro Aufgabe, weil ein kluges Modell oft weniger Anläufe braucht. Sonnet ist dein Alltagswerkzeug, und bei kniffligen oder heiklen Fällen wechselst du zu Opus. Kein Modell macht echte Personendaten sicher, das bleibt deine Aufgabe."
+ },
+ {
   "nr": 17,
   "titel": "Chat oder Claude Code?",
   "kurz": "Wann sich Claude Code lohnt und wann der Chat reicht, plus der wichtigste Profi-Trick: ein Prüfschritt, der nur bestanden oder durchgefallen kennt.",
