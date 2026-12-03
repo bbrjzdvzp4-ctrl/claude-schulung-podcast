@@ -1,5 +1,18 @@
 [
  {
+  "nr": 5,
+  "titel": "Warum ist der Turm von Pisa schief?",
+  "kurz": "Weicher Boden, ein glücklicher Baustopp und eine clevere Rettung: die Geschichte eines berühmten Fehlers.",
+  "gebiet": "geschichte",
+  "datum": "2026-12-03",
+  "pub": "Thu, 03 Dec 2026 12:59:31 +0000",
+  "datei": "folge-005.mp3",
+  "bild": "folge-005.jpg",
+  "bytes": 2468973,
+  "dauer": 309,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 4,
   "titel": "Wie macht die Mikrowelle Essen warm?",
   "kurz": "Von tanzenden Wasserteilchen, heißen Punkten und einem geschmolzenen Schokoriegel.",

@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Warum ist der Turm von Pisa schief?</title>
+   <description><![CDATA[<p>Weicher Boden, ein glücklicher Baustopp und eine clevere Rettung: die Geschichte eines berühmten Fehlers.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Weicher Boden, ein glücklicher Baustopp und eine clevere Rettung: die Geschichte eines berühmten Fehlers.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-005.mp3" length="2468973" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-005</guid>
+   <pubDate>Thu, 03 Dec 2026 12:59:31 +0000</pubDate>
+   <itunes:duration>5:09</itunes:duration>
+   <itunes:episode>5</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-005.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Wie macht die Mikrowelle Essen warm?</title>
    <description><![CDATA[<p>Von tanzenden Wasserteilchen, heißen Punkten und einem geschmolzenen Schokoriegel.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Von tanzenden Wasserteilchen, heißen Punkten und einem geschmolzenen Schokoriegel.</itunes:summary>
