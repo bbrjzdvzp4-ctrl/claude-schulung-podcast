@@ -1,5 +1,18 @@
 [
  {
+  "nr": 7,
+  "titel": "Warum bekommen wir Gänsehaut?",
+  "kurz": "Ein winziger Muskel, ein Erbe aus Fellzeiten und eine überraschende Entdeckung über Haarwachstum.",
+  "gebiet": "koerper",
+  "datum": "2026-12-03",
+  "pub": "Thu, 03 Dec 2026 13:02:33 +0000",
+  "datei": "folge-007.mp3",
+  "bild": "folge-007.jpg",
+  "bytes": 2611821,
+  "dauer": 326,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 6,
   "titel": "Warum wird das Laub im Herbst bunt?",
   "kurz": "Warum das Gelb schon immer im Blatt steckt und das Rot ein Rätsel bleibt.",
