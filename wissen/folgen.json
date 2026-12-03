@@ -1,5 +1,18 @@
 [
  {
+  "nr": 10,
+  "titel": "Warum ist der Februar so kurz?",
+  "kurz": "Ein römischer Aberglaube, Cäsars Kalenderreform und ein dreißigster Februar in Schweden.",
+  "gebiet": "kurioses",
+  "datum": "2026-12-03",
+  "pub": "Thu, 03 Dec 2026 13:07:46 +0000",
+  "datei": "folge-010.mp3",
+  "bild": "folge-010.jpg",
+  "bytes": 2679021,
+  "dauer": 335,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 9,
   "titel": "Woher kommt der Weihnachtsbaum?",
   "kurz": "Vom Paradiesspiel mit roten Äpfeln bis zur Glaskugel aus Thüringen: die Geschichte eines jungen Brauchs.",

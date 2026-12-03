@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Warum ist der Februar so kurz?</title>
+   <description><![CDATA[<p>Ein römischer Aberglaube, Cäsars Kalenderreform und ein dreißigster Februar in Schweden.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Ein römischer Aberglaube, Cäsars Kalenderreform und ein dreißigster Februar in Schweden.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-010.mp3" length="2679021" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-010</guid>
+   <pubDate>Thu, 03 Dec 2026 13:07:46 +0000</pubDate>
+   <itunes:duration>5:35</itunes:duration>
+   <itunes:episode>10</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-010.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Woher kommt der Weihnachtsbaum?</title>
    <description><![CDATA[<p>Vom Paradiesspiel mit roten Äpfeln bis zur Glaskugel aus Thüringen: die Geschichte eines jungen Brauchs.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Vom Paradiesspiel mit roten Äpfeln bis zur Glaskugel aus Thüringen: die Geschichte eines jungen Brauchs.</itunes:summary>
