@@ -1,5 +1,18 @@
 [
  {
+  "nr": 2,
+  "titel": "Warum sehen wir immer dieselbe Mondseite?",
+  "kurz": "Wie die Schwerkraft den Mond einrasten ließ und warum wir trotzdem mehr als die Hälfte von ihm sehen.",
+  "gebiet": "weltraum",
+  "datum": "2026-12-03",
+  "pub": "Thu, 03 Dec 2026 12:54:50 +0000",
+  "datei": "folge-002.mp3",
+  "bild": "folge-002.jpg",
+  "bytes": 2410797,
+  "dauer": 301,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 1,
   "titel": "Warum ist das Meer salzig?",
   "kurz": "Regen, Steine, Vulkane und ein riesiger Kochtopf: woher das Salz im Meer kommt.",
