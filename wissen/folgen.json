@@ -1,5 +1,18 @@
 [
  {
+  "nr": 6,
+  "titel": "Warum wird das Laub im Herbst bunt?",
+  "kurz": "Warum das Gelb schon immer im Blatt steckt und das Rot ein Rätsel bleibt.",
+  "gebiet": "natur",
+  "datum": "2026-12-03",
+  "pub": "Thu, 03 Dec 2026 13:00:58 +0000",
+  "datei": "folge-006.mp3",
+  "bild": "folge-006.jpg",
+  "bytes": 2468781,
+  "dauer": 309,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 5,
   "titel": "Warum ist der Turm von Pisa schief?",
   "kurz": "Weicher Boden, ein glücklicher Baustopp und eine clevere Rettung: die Geschichte eines berühmten Fehlers.",
