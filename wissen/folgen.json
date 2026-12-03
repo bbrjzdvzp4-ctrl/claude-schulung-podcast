@@ -1,5 +1,18 @@
 [
  {
+  "nr": 3,
+  "titel": "Woher haben die Wochentage ihre Namen?",
+  "kurz": "Wie Planeten, germanische Götter und die Kirche unsere Woche geprägt haben.",
+  "gebiet": "sprache",
+  "datum": "2026-12-03",
+  "pub": "Thu, 03 Dec 2026 12:56:31 +0000",
+  "datei": "folge-003.mp3",
+  "bild": "folge-003.jpg",
+  "bytes": 2814189,
+  "dauer": 352,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 2,
   "titel": "Warum sehen wir immer dieselbe Mondseite?",
   "kurz": "Wie die Schwerkraft den Mond einrasten ließ und warum wir trotzdem mehr als die Hälfte von ihm sehen.",
