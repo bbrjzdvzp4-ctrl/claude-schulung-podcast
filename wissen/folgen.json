@@ -1,5 +1,18 @@
 [
  {
+  "nr": 8,
+  "titel": "Warum enden Preise auf neunundneunzig?",
+  "kurz": "Wie eine einzige Ziffer unser Gehirn austrickst und warum Luxusläden darauf verzichten.",
+  "gebiet": "wirtschaft",
+  "datum": "2026-12-03",
+  "pub": "Thu, 03 Dec 2026 13:04:10 +0000",
+  "datei": "folge-008.mp3",
+  "bild": "folge-008.jpg",
+  "bytes": 2623149,
+  "dauer": 328,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 7,
   "titel": "Warum bekommen wir Gänsehaut?",
   "kurz": "Ein winziger Muskel, ein Erbe aus Fellzeiten und eine überraschende Entdeckung über Haarwachstum.",
