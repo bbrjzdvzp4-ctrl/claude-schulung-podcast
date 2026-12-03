@@ -1,5 +1,18 @@
 [
  {
+  "nr": 4,
+  "titel": "Wie macht die Mikrowelle Essen warm?",
+  "kurz": "Von tanzenden Wasserteilchen, heißen Punkten und einem geschmolzenen Schokoriegel.",
+  "gebiet": "technik",
+  "datum": "2026-12-03",
+  "pub": "Thu, 03 Dec 2026 12:58:01 +0000",
+  "datei": "folge-004.mp3",
+  "bild": "folge-004.jpg",
+  "bytes": 2560941,
+  "dauer": 320,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 3,
   "titel": "Woher haben die Wochentage ihre Namen?",
   "kurz": "Wie Planeten, germanische Götter und die Kirche unsere Woche geprägt haben.",

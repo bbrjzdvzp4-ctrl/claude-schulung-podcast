@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Wie macht die Mikrowelle Essen warm?</title>
+   <description><![CDATA[<p>Von tanzenden Wasserteilchen, heißen Punkten und einem geschmolzenen Schokoriegel.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Von tanzenden Wasserteilchen, heißen Punkten und einem geschmolzenen Schokoriegel.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-004.mp3" length="2560941" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-004</guid>
+   <pubDate>Thu, 03 Dec 2026 12:58:01 +0000</pubDate>
+   <itunes:duration>5:20</itunes:duration>
+   <itunes:episode>4</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-004.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Woher haben die Wochentage ihre Namen?</title>
    <description><![CDATA[<p>Wie Planeten, germanische Götter und die Kirche unsere Woche geprägt haben.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Wie Planeten, germanische Götter und die Kirche unsere Woche geprägt haben.</itunes:summary>
