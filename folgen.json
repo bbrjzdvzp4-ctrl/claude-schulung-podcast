@@ -1,5 +1,17 @@
 [
  {
+  "nr": 19,
+  "titel": "Sensible Daten sicher nutzen",
+  "kurz": "Wie du Namen vor dem Senden sauber ersetzt, was ein Container schützt und was nicht, und wann Auftragsverarbeitungsvertrag oder lokales Modell helfen.",
+  "datum": "2026-12-04",
+  "datei": "folge-19.mp3",
+  "fassung": 1,
+  "bytes": 3893805,
+  "dauer": 487,
+  "uebung": "Du baust dir ein kleines Ersetzungs-Werkzeug, das auf deinem Rechner bleibt. Schritt eins: Bitte Claude, dir ein kurzes Python-Skript zu schreiben. Es soll eine Liste mit zwei Spalten lesen, links der echte Begriff, rechts der Platzhalter. Damit tauscht es in einer Textdatei hin und auf Wunsch wieder zurück. Schritt zwei: Leg die Liste als CSV-Datei auf deinem Rechner an, nur mit erfundenen Namen wie Erika Musterfrau und Mieterin A. Schritt drei: Schreib eine erfundene Beschwerde und lass das Skript ersetzen. Lies das Ergebnis und streiche von Hand, was noch verrät, um wen es geht. Schritt vier: Gib den bereinigten Text an Claude, lass eine Antwort schreiben und tausche mit dem Skript zurück. Schritt fünf: Speichere Skript und Liste im Ordner Bastelprojekte.",
+  "zusammenfassung": "Pseudonymisierte Daten bleiben personenbezogen, weil du sie zurückführen kannst. Nicht nur Namen verraten Menschen, auch Wohnungslage, Datum und Krankheiten, also lässt du Unnötiges weg. Das Ersetzen passiert vor dem Senden auf deinem Rechner, nie erst bei Claude. Der Container schützt den Rechner, nicht die Daten. Echte Hebel sind der Vertrag zur Auftragsverarbeitung, die Einstellung zum Training und lokale Modelle."
+ },
+ {
   "nr": 18,
   "titel": "Welches Modell wofür",
   "kurz": "Haiku, Sonnet, Opus und Fable im Vergleich: was sie können, was sie dein Kontingent kosten und drei einfache Faustregeln für die Wahl.",
