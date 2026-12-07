@@ -1,5 +1,17 @@
 [
  {
+  "nr": 20,
+  "titel": "Claude Code einrichten",
+  "kurz": "Du installierst Claude Code, führst dein erstes Gespräch im Plan-Modus und baust ein kleines Werkzeug mit eigenem Merkzettel.",
+  "datum": "2026-12-07",
+  "datei": "folge-20.mp3",
+  "fassung": 1,
+  "bytes": 4061997,
+  "dauer": 508,
+  "uebung": "Am Ende hast du Claude Code eingerichtet und ein erstes eigenes Werkzeug gebaut. Schritt eins: Öffne die offizielle Startseite von Claude Code, kopiere den Befehl für dein System und installiere es. Prüfe danach in einem neuen Fenster die Version. Schritt zwei: Leg im Ordner Bastelprojekte einen Unterordner Filamentliste an. Lege dort eine CSV-Datei mit sechs erfundenen Rollen an, mit Material, Farbe und Restgewicht in Gramm. Schritt drei: Starte Claude Code in diesem Ordner, schalte in den Plan-Modus und bitte um ein Programm, das dir für ein Druckgewicht sagt, welche Rollen reichen. Lies den Plan, bevor du ihn freigibst. Schritt vier: Lass das Programm bauen und mit zwei Beispielen testen. Schritt fünf: Tippe Schrägstrich init und ergänze im Merkzettel deine drei eigenen Regeln.",
+  "zusammenfassung": "Claude Code braucht ein bezahltes Abo und wird mit einem einzigen Befehl von der offiziellen Seite installiert. Ein kurzer Versionstest im neuen Fenster beweist, dass die Installation steht. Im Standardmodus fragt Claude Code vor jeder Änderung, und du bleibst der Bauleiter. Profis starten im Plan-Modus und geben erst nach dem Lesen frei. Der Merkzettel Claude Punkt M D sorgt dafür, dass sich Claude Code dein Projekt über mehrere Sitzungen merkt."
+ },
+ {
   "nr": 19,
   "titel": "Sensible Daten sicher nutzen",
   "kurz": "Wie du Namen vor dem Senden sauber ersetzt, was ein Container schützt und was nicht, und wann Auftragsverarbeitungsvertrag oder lokales Modell helfen.",
