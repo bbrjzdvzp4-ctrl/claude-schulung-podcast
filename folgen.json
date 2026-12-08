@@ -1,5 +1,17 @@
 [
  {
+  "nr": 21,
+  "titel": "Heimserver mit dem Raspberry Pi",
+  "kurz": "Du richtest einen Raspberry Pi ohne Bildschirm als kleinen Heimserver ein, mit Pi-hole als erstem Dienst. Claude begleitet dich dabei, erklärt jeden Befehl und hilft beim Betriebstagebuch.",
+  "datum": "2026-12-08",
+  "datei": "folge-21.mp3",
+  "fassung": 1,
+  "bytes": 3954093,
+  "dauer": 494,
+  "uebung": "Am Ende hast du einen laufenden Werbeblocker und ein Betriebstagebuch. Schritt eins: Bitte Claude im Chat um einen Bauplan für Pi-hole auf deinem Raspberry Pi, mit einer Erklärung zu jedem Schritt. Schritt zwei: Schreib mit dem Raspberry Pi Imager das Betriebssystem auf eine Speicherkarte. Trag dabei Rechnername, Benutzer, WLAN und S-S-H ein. Schritt drei: Reserviere im Router eine feste I-P-Adresse für den Pi und verbinde dich per S-S-H von deinem Laptop. Schritt vier: Installiere Pi-hole nach der offiziellen Anleitung. Lass dir das Installationsskript vorher von Claude erklären. Schritt fünf: Leg die Textdatei Betriebstagebuch an und lass Claude den ersten Eintrag formulieren. Passwörter kommen dort nicht hinein.",
+  "zusammenfassung": "Ein Heimserver ist ein Rechner, der rund um die Uhr läuft und deinen Geräten einen Dienst anbietet. Pi-hole ist ein guter erster Dienst und blockiert Werbung im ganzen Heimnetz über den Namensdienst. Mit dem Raspberry Pi Imager trägst du Benutzer, WLAN und S-S-H vorher ein und brauchst keinen Bildschirm. Jeden Befehl lässt du dir von Claude erklären, bevor du ihn startest, und Passwörter bleiben draußen. Ein Betriebstagebuch hält fest, was du wann und warum geändert hast."
+ },
+ {
   "nr": 20,
   "titel": "Claude Code einrichten",
   "kurz": "Du installierst Claude Code, führst dein erstes Gespräch im Plan-Modus und baust ein kleines Werkzeug mit eigenem Merkzettel.",
