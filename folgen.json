@@ -1,5 +1,17 @@
 [
  {
+  "nr": 22,
+  "titel": "Teile per Code konstruieren",
+  "kurz": "Wie du mit Claude und OpenSCAD Halterungen und Ersatzteile für deinen 3D-Drucker als Code beschreibst, mit Probestück und sauberer Rechnung.",
+  "datum": "2026-12-09",
+  "datei": "folge-22.mp3",
+  "fassung": 1,
+  "bytes": 4024557,
+  "dauer": 503,
+  "uebung": "Am Ende hast du ein eigenes parametrisches Bauteil, das du immer wieder anpassen kannst. Schritt eins: Installiere OpenSCAD von der offiziellen Seite, such einfach nach OpenSCAD Download. Schritt zwei: Such dir ein einfaches Teil aus, zum Beispiel eine Halterung für ein Werkzeug oder einen Kabelhalter für die Werkstatt. Miss alle Maße mit der Schieblehre. Schritt drei: Bitte Claude um ein parametrisches OpenSCAD-Skript für den Customizer. Nenne dabei alle Maße, deinen Drucker und das Material, und verlange einen Wert für das Spiel. Schritt vier: Druck zuerst ein kleines Probestück und passe das Spiel an. Schritt fünf: Druck das fertige Teil und speichere Skript und Maße zusammen in einem Ordner Konstruktionen.",
+  "zusammenfassung": "Bei der Konstruktion per Code beschreibt eine Textdatei das Teil, und OpenSCAD baut daraus das Modell. Parametrisch heißt, die wichtigen Maße stehen oben als benannte Werte, wie Zellen in deinem Excel-Werkzeug. Vor dem ersten Code misst du genau und nennst Claude Maße, Drucker und Material. Ein kleines Probestück und ein eigener Wert für das Spiel sparen dir lange Fehldrucke. Rechnungen lässt du Claude als Programm ausführen, und sicherheitsrelevante Teile überlässt du dem Fachbetrieb."
+ },
+ {
   "nr": 21,
   "titel": "Heimserver mit dem Raspberry Pi",
   "kurz": "Du richtest einen Raspberry Pi ohne Bildschirm als kleinen Heimserver ein, mit Pi-hole als erstem Dienst. Claude begleitet dich dabei, erklärt jeden Befehl und hilft beim Betriebstagebuch.",
