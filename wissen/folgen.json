@@ -1,5 +1,18 @@
 [
  {
+  "nr": 16,
+  "titel": "Woher kommt das Wort Okay?",
+  "kurz": "Wie ein Zeitungswitz aus Boston zum bekanntesten Wort der Welt wurde.",
+  "gebiet": "sprache",
+  "datum": "2026-12-10",
+  "pub": "Thu, 10 Dec 2026 13:01:00 +0000",
+  "datei": "folge-016.mp3",
+  "bild": "folge-016.jpg",
+  "bytes": 2697837,
+  "dauer": 337,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 15,
   "titel": "Warum werden Finger im Wasser schrumpelig?",
   "kurz": "Warum die Haut in der Badewanne Runzeln wirft und was die Nerven damit zu tun haben.",
