@@ -1,5 +1,18 @@
 [
  {
+  "nr": 15,
+  "titel": "Warum werden Finger im Wasser schrumpelig?",
+  "kurz": "Warum die Haut in der Badewanne Runzeln wirft und was die Nerven damit zu tun haben.",
+  "gebiet": "koerper",
+  "datum": "2026-12-10",
+  "pub": "Thu, 10 Dec 2026 12:59:13 +0000",
+  "datei": "folge-015.mp3",
+  "bild": "folge-015.jpg",
+  "bytes": 2543277,
+  "dauer": 318,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 14,
   "titel": "Warum fahren die Briten links?",
   "kurz": "Von Rittern, Pferdewagen und Napoleon: Warum ein Teil der Welt links und der andere rechts fährt.",
