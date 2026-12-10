@@ -1,5 +1,18 @@
 [
  {
+  "nr": 20,
+  "titel": "Fällt das Butterbrot immer auf die Butter?",
+  "kurz": "Warum ein Butterbrot meist mit der Butterseite landet und was die Tischhöhe damit zu tun hat.",
+  "gebiet": "kurioses",
+  "datum": "2026-12-10",
+  "pub": "Thu, 10 Dec 2026 13:08:07 +0000",
+  "datei": "folge-020.mp3",
+  "bild": "folge-020.jpg",
+  "bytes": 2474349,
+  "dauer": 309,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 19,
   "titel": "Woher kommt der Adventskranz?",
   "kurz": "Wie aus einem Wagenrad voller Kerzen in einem Hamburger Kinderheim der Adventskranz wurde.",
