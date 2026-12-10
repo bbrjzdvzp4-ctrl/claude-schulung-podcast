@@ -1,5 +1,18 @@
 [
  {
+  "nr": 12,
+  "titel": "Wie macht ein Kühlschrank kalt?",
+  "kurz": "Warum ein Kühlschrank keine Kälte erzeugt, sondern Wärme aus dem Inneren nach draußen trägt.",
+  "gebiet": "technik",
+  "datum": "2026-12-10",
+  "pub": "Thu, 10 Dec 2026 12:54:42 +0000",
+  "datei": "folge-012.mp3",
+  "bild": "folge-012.jpg",
+  "bytes": 2598765,
+  "dauer": 325,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 11,
   "titel": "Warum ist die Sahara eine Wüste?",
   "kurz": "Ein riesiges Förderband aus Luft, eine einst grüne Sahara und Wüstenstaub, der den Regenwald düngt.",

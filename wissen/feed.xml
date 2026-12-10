@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Wie macht ein Kühlschrank kalt?</title>
+   <description><![CDATA[<p>Warum ein Kühlschrank keine Kälte erzeugt, sondern Wärme aus dem Inneren nach draußen trägt.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Warum ein Kühlschrank keine Kälte erzeugt, sondern Wärme aus dem Inneren nach draußen trägt.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-012.mp3" length="2598765" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-012</guid>
+   <pubDate>Thu, 10 Dec 2026 12:54:42 +0000</pubDate>
+   <itunes:duration>5:25</itunes:duration>
+   <itunes:episode>12</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-012.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Warum ist die Sahara eine Wüste?</title>
    <description><![CDATA[<p>Ein riesiges Förderband aus Luft, eine einst grüne Sahara und Wüstenstaub, der den Regenwald düngt.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Ein riesiges Förderband aus Luft, eine einst grüne Sahara und Wüstenstaub, der den Regenwald düngt.</itunes:summary>
