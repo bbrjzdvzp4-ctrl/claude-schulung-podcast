@@ -1,5 +1,18 @@
 [
  {
+  "nr": 21,
+  "titel": "Warum hat Island so viele Vulkane?",
+  "kurz": "Wie auseinanderdriftende Platten und ein heißer Fleck in der Tiefe eine ganze Insel gebaut haben.",
+  "gebiet": "geografie",
+  "datum": "2026-12-10",
+  "pub": "Thu, 10 Dec 2026 13:09:43 +0000",
+  "datei": "folge-021.mp3",
+  "bild": "folge-021.jpg",
+  "bytes": 2818605,
+  "dauer": 352,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 20,
   "titel": "Fällt das Butterbrot immer auf die Butter?",
   "kurz": "Warum ein Butterbrot meist mit der Butterseite landet und was die Tischhöhe damit zu tun hat.",
