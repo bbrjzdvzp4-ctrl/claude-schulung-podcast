@@ -1,5 +1,18 @@
 [
  {
+  "nr": 13,
+  "titel": "Wie finden Zugvögel ihren Weg?",
+  "kurz": "Sonne, Sterne und Magnetfeld: Mit welchen Kompassen Zugvögel tausende Kilometer weit ihr Ziel finden.",
+  "gebiet": "natur",
+  "datum": "2026-12-10",
+  "pub": "Thu, 10 Dec 2026 12:56:15 +0000",
+  "datei": "folge-013.mp3",
+  "bild": "folge-013.jpg",
+  "bytes": 2561517,
+  "dauer": 320,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 12,
   "titel": "Wie macht ein Kühlschrank kalt?",
   "kurz": "Warum ein Kühlschrank keine Kälte erzeugt, sondern Wärme aus dem Inneren nach draußen trägt.",
