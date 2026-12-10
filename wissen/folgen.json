@@ -1,5 +1,18 @@
 [
  {
+  "nr": 18,
+  "titel": "Wie entstand das Papiergeld?",
+  "kurz": "Von schweren Eisenmünzen in China bis zu Kupferplatten in Schweden: Warum ein Stück Papier plötzlich Geld wurde.",
+  "gebiet": "wirtschaft",
+  "datum": "2026-12-10",
+  "pub": "Thu, 10 Dec 2026 13:03:57 +0000",
+  "datei": "folge-018.mp3",
+  "bild": "folge-018.jpg",
+  "bytes": 2654637,
+  "dauer": 332,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 17,
   "titel": "Warum ist der Mars rot?",
   "kurz": "Rost, Staubstürme und eine feuchte Vergangenheit: Was hinter der Farbe unseres Nachbarplaneten steckt.",
