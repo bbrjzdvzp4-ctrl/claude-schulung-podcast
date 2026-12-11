@@ -1,5 +1,17 @@
 [
  {
+  "nr": 23,
+  "titel": "Dein eigenes Büro-Werkzeug",
+  "kurz": "Du baust mit Claude einen Helfer für Handwerkeraufträge: Routine beschreiben, die passende Bauform wählen und mit erfundenen Daten sicher testen.",
+  "datum": "2026-12-11",
+  "datei": "folge-23.mp3",
+  "fassung": 1,
+  "bytes": 3965997,
+  "dauer": 496,
+  "uebung": "Am Ende hast du deinen eigenen Auftragshelfer als Artefakt. Schritt eins: Schreib in drei Sätzen auf, was hineingeht, was passieren soll und was herauskommt. Schritt zwei: Gib das Claude und bitte um Rückfragen, bis ein kurzes Lastenheft mit höchstens zehn Punkten steht. Schritt drei: Lass Claude daraus ein Artefakt bauen, mit Feldern für Wohnanlage, Schaden und Dringlichkeit und einem Knopf, der den Auftragstext erzeugt. Schritt vier: Teste mit drei erfundenen Fällen, einem normalen, einem Notfall und einer Meldung, bei der etwas fehlt. Beschreib Claude in Worten, was dir nicht gefällt. Schritt fünf: Speichere das Lastenheft in deinem Projekt und gib dem Artefakt einen klaren Namen, damit du es jeden Montag wiederfindest.",
+  "zusammenfassung": "Jedes Werkzeug hat drei Teile, nämlich was hineingeht, was passiert und was herauskommt. Vor dem Bauen lässt du dir von Claude Fragen stellen und schreibst ein kurzes Lastenheft. Für Felder und einen Knopf nimmst du ein Artefakt, für viele Dateien ein Skript und für reinen Text eine Vorlage. Du testest mit einem normalen Fall, einem Notfall und einem Grenzfall, immer mit erfundenen Daten. Beim Teilen und im geteilten Speicher haben echte Mieterdaten nichts verloren."
+ },
+ {
   "nr": 22,
   "titel": "Teile per Code konstruieren",
   "kurz": "Wie du mit Claude und OpenSCAD Halterungen und Ersatzteile für deinen 3D-Drucker als Code beschreibst, mit Probestück und sauberer Rechnung.",
