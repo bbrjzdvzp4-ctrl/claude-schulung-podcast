@@ -1,5 +1,17 @@
 [
  {
+  "nr": 24,
+  "titel": "Dein KI-Werkzeugkasten",
+  "kurz": "Du ordnest deine Claude-Helfer in einem Werkzeugkasten, findest feste Routinen und richtest dir einen Wochen-Radar für Neuigkeiten ein.",
+  "datum": "2026-12-14",
+  "datei": "folge-24.mp3",
+  "fassung": 1,
+  "bytes": 4337709,
+  "dauer": 542,
+  "uebung": "Am Ende hast du deinen Werkzeugkasten und einen kleinen Wochen-Radar. Schritt eins: Leg in deinem Claude-Projekt ein Dokument mit dem Namen Werkzeugkasten an. Schritt zwei: Trag jeden Helfer ein, den du in dieser Schulung gebaut hast, mit Namen, Zweck und Fundort, jeweils in einer Zeile. Schritt drei: Bitte Claude, die Liste durchzusehen und dir zu sagen, welcher Helfer doppelt ist und welcher fehlt. Schritt vier: Richte eine geplante Aufgabe ein, die jeden Freitagnachmittag die Versionshinweise von Claude und die Neuigkeiten von Anthropic liest. Sie soll dir höchstens fünf Punkte schicken, jeweils mit dem Satz, ob dich das im Büro oder beim Basteln betrifft. Schritt fünf: Trag den Wochen-Radar selbst als ersten neuen Eintrag in deinen Werkzeugkasten ein.",
+  "zusammenfassung": "Dein Werkzeugkasten ist eine einfache Übersicht mit Name, Zweck und Fundort jedes Helfers. Einmal im Monat mistest du aus, denn fünf gute Helfer schlagen zwanzig halbfertige. Kleine feste Routinen wie Wochenstart und Spielwiese halten dich dran, ohne viel Zeit zu kosten. Neuigkeiten holst du dir aus den Versionshinweisen und von der Neuigkeiten-Seite von Anthropic, alles andere prüfst du dort nach. Eine geplante Aufgabe kann dir jede Woche zusammenfassen, was davon dich wirklich betrifft."
+ },
+ {
   "nr": 23,
   "titel": "Dein eigenes Büro-Werkzeug",
   "kurz": "Du baust mit Claude einen Helfer für Handwerkeraufträge: Routine beschreiben, die passende Bauform wählen und mit erfundenen Daten sicher testen.",
