@@ -1,5 +1,17 @@
 [
  {
+  "nr": 25,
+  "titel": "Dein persönliches Morgen-Briefing",
+  "kurz": "Claude Duet fängt von selbst an zu arbeiten, fehlt aber in Deutschland. Du baust dir den nützlichsten Teil selbst: ein kurzes Briefing, das jeden Werktag fertig auf dich wartet.",
+  "datum": "2026-12-15",
+  "datei": "folge-25.mp3",
+  "fassung": 1,
+  "bytes": 3858093,
+  "dauer": 482,
+  "uebung": "Am Ende hast du ein Briefing, das an jedem Werktag von selbst kommt. Schritt eins: Prüfe in Claude, ob dein privater Kalender verbunden ist. Schritt zwei: Schreib eine Anweisung mit den drei Fragen. Wer auf dich wartet, kann Claude nur beantworten, wenn auch dein privates Postfach verbunden ist. Schritt drei: Ergänze die drei Regeln. Höchstens acht Sätze, immer mit Fundstelle, und eine fehlende Verbindung steht ganz oben. Schritt vier: Lass die Anweisung einmal im Chat laufen und vergleiche das Ergebnis mit deinem Kalender. Schritt fünf: Bitte Claude, daraus eine geplante Aufgabe für jeden Werktag um kurz nach sechs zu machen. Schreib dazu, dass sie nur lesen darf, und sieh nach, welche Betriebsart eingestellt ist. Danach trägst du das Briefing in deinen Werkzeugkasten ein.",
+  "zusammenfassung": "Claude Duet fängt von selbst an zu arbeiten, ist in Deutschland aber noch nicht verfügbar. Den nützlichsten Teil baust du dir selbst aus Konnektor, geplanter Aufgabe und guter Anweisung. Ein gutes Briefing wählt aus und beantwortet nur, was fest ist, was vorher fehlt und wer wartet. Eine fehlende Verbindung muss ganz oben stehen, weil ein kaputtes Briefing sonst wie ein ruhiger Tag aussieht. Dein Briefing darf nur lesen, und das Postfach im Büro bleibt ohne Zustimmung und Vertrag außen vor."
+ },
+ {
   "nr": 24,
   "titel": "Dein KI-Werkzeugkasten",
   "kurz": "Du ordnest deine Claude-Helfer in einem Werkzeugkasten, findest feste Routinen und richtest dir einen Wochen-Radar für Neuigkeiten ein.",
