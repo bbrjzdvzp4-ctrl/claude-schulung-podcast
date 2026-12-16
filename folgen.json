@@ -1,5 +1,17 @@
 [
  {
+  "nr": 26,
+  "titel": "Der Fernseher pausiert von selbst",
+  "kurz": "Ein Radarsensor merkt, dass du vom Sofa aufstehst, und der Film hält an. Du planst das Projekt mit Claude vom Sensor bis zur Regel und hast am Ende einen fertigen Bauplan.",
+  "datum": "2026-12-16",
+  "datei": "folge-26.mp3",
+  "fassung": 1,
+  "bytes": 3895341,
+  "dauer": 487,
+  "uebung": "Du brauchst dafür noch kein einziges Bauteil. Am Ende hast du einen fertigen Bauplan. Schritt eins: Sieh nach, ob Home Assistant deinen Fernseher oder deine Streaming-Box pausieren kann. Schritt zwei: Beschreib Claude dein Wohnzimmer. Wie weit ist das Sofa weg, wo laufen Leute vorbei, gibt es eine Katze? Schritt drei: Bitte Claude, dir erst Fragen zu stellen und dann eine Teileliste und einen Anschlussplan zu schreiben. Die offizielle Anleitung soll Claude dabei als Quelle nennen. Schritt vier: Lass dir die Regel in einfachen Sätzen aufschreiben, mit Wartezeit und Ausnahmen. Frag danach: In welchen fünf Situationen würde diese Regel nerven? Schritt fünf: Verbessere die Regel und speichere alles als Bauplan in deinem Werkzeugkasten. Dein WLAN-Passwort gehört nicht in den Chat, dort steht nur ein Platzhalter.",
+  "zusammenfassung": "Ein Radarsensor erkennt dich auch dann, wenn du still auf dem Sofa sitzt. Der Sensor fühlt, der Funkchip meldet, und die Zentrale drückt auf Pause. Claude schreibt die Beschreibung für den Funkchip, wenn du genaue Modelle nennst und die offizielle Anleitung verlangst. Bau und prüfe immer nur ein Stück, sonst findest du den Fehler nicht. Eine gute Regel hat Geduld und kennt ihre Ausnahmen."
+ },
+ {
   "nr": 25,
   "titel": "Dein persönliches Morgen-Briefing",
   "kurz": "Claude Duet fängt von selbst an zu arbeiten, fehlt aber in Deutschland. Du baust dir den nützlichsten Teil selbst: ein kurzes Briefing, das jeden Werktag fertig auf dich wartet.",
