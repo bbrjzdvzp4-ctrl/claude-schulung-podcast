@@ -1,5 +1,18 @@
 [
  {
+  "nr": 23,
+  "titel": "Woher weiß das Navi, wo du bist?",
+  "kurz": "Wie dein Gerät nur durch Zuhören deinen Standort findet, und was Einstein damit zu tun hat.",
+  "gebiet": "technik",
+  "datum": "2026-12-17",
+  "pub": "Thu, 17 Dec 2026 12:56:20 +0000",
+  "datei": "folge-023.mp3",
+  "bild": "folge-023.jpg",
+  "bytes": 2527725,
+  "dauer": 316,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 22,
   "titel": "Warum hat der Saturn Ringe?",
   "kurz": "Milliarden Eisbrocken, hauchdünn verteilt: woher die Ringe des Saturn kommen und warum sie nicht ewig bleiben.",

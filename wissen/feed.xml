@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Woher weiß das Navi, wo du bist?</title>
+   <description><![CDATA[<p>Wie dein Gerät nur durch Zuhören deinen Standort findet, und was Einstein damit zu tun hat.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Wie dein Gerät nur durch Zuhören deinen Standort findet, und was Einstein damit zu tun hat.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-023.mp3" length="2527725" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-023</guid>
+   <pubDate>Thu, 17 Dec 2026 12:56:20 +0000</pubDate>
+   <itunes:duration>5:16</itunes:duration>
+   <itunes:episode>23</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-023.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Warum hat der Saturn Ringe?</title>
    <description><![CDATA[<p>Milliarden Eisbrocken, hauchdünn verteilt: woher die Ringe des Saturn kommen und warum sie nicht ewig bleiben.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Milliarden Eisbrocken, hauchdünn verteilt: woher die Ringe des Saturn kommen und warum sie nicht ewig bleiben.</itunes:summary>
