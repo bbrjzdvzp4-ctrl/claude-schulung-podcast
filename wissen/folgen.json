@@ -1,5 +1,18 @@
 [
  {
+  "nr": 28,
+  "titel": "Was war dran am Tulpenfieber?",
+  "kurz": "Wie Blumenzwiebeln ein Vermögen kosteten, und warum die berühmte Legende nur halb stimmt.",
+  "gebiet": "wirtschaft",
+  "datum": "2026-12-17",
+  "pub": "Thu, 17 Dec 2026 13:09:35 +0000",
+  "datei": "folge-028.mp3",
+  "bild": "folge-028.jpg",
+  "bytes": 2409837,
+  "dauer": 301,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 27,
   "titel": "Warum gähnen wir?",
   "kurz": "Sauerstoffmangel ist es nicht: was beim Gähnen passiert und warum es so ansteckend ist.",
