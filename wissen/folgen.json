@@ -1,5 +1,18 @@
 [
  {
+  "nr": 24,
+  "titel": "Wer löste das Rätsel des Längengrads?",
+  "kurz": "Wie ein gelernter Tischler mit einer Uhr das größte Problem der Seefahrt löste.",
+  "gebiet": "geschichte",
+  "datum": "2026-12-17",
+  "pub": "Thu, 17 Dec 2026 13:03:56 +0000",
+  "datei": "folge-024.mp3",
+  "bild": "folge-024.jpg",
+  "bytes": 2597229,
+  "dauer": 325,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 23,
   "titel": "Woher weiß das Navi, wo du bist?",
   "kurz": "Wie dein Gerät nur durch Zuhören deinen Standort findet, und was Einstein damit zu tun hat.",

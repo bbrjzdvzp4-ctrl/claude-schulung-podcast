@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Wer löste das Rätsel des Längengrads?</title>
+   <description><![CDATA[<p>Wie ein gelernter Tischler mit einer Uhr das größte Problem der Seefahrt löste.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Wie ein gelernter Tischler mit einer Uhr das größte Problem der Seefahrt löste.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-024.mp3" length="2597229" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-024</guid>
+   <pubDate>Thu, 17 Dec 2026 13:03:56 +0000</pubDate>
+   <itunes:duration>5:25</itunes:duration>
+   <itunes:episode>24</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-024.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Woher weiß das Navi, wo du bist?</title>
    <description><![CDATA[<p>Wie dein Gerät nur durch Zuhören deinen Standort findet, und was Einstein damit zu tun hat.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Wie dein Gerät nur durch Zuhören deinen Standort findet, und was Einstein damit zu tun hat.</itunes:summary>
