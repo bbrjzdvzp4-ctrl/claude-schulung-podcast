@@ -1,5 +1,18 @@
 [
  {
+  "nr": 30,
+  "titel": "Wie verlor Australien gegen Vögel?",
+  "kurz": "Maschinengewehre gegen Emus: die wahre Geschichte eines ziemlich peinlichen Feldzugs.",
+  "gebiet": "kurioses",
+  "datum": "2026-12-17",
+  "pub": "Thu, 17 Dec 2026 13:12:06 +0000",
+  "datei": "folge-030.mp3",
+  "bild": "folge-030.jpg",
+  "bytes": 2457453,
+  "dauer": 307,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 29,
   "titel": "Wie kommt Farbe ins Feuerwerk?",
   "kurz": "Von platzendem Bambus in China bis zu leuchtenden Metallen am Silvesterhimmel.",
