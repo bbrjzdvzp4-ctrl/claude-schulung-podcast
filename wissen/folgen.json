@@ -1,5 +1,18 @@
 [
  {
+  "nr": 27,
+  "titel": "Warum gähnen wir?",
+  "kurz": "Sauerstoffmangel ist es nicht: was beim Gähnen passiert und warum es so ansteckend ist.",
+  "gebiet": "koerper",
+  "datum": "2026-12-17",
+  "pub": "Thu, 17 Dec 2026 13:08:44 +0000",
+  "datei": "folge-027.mp3",
+  "bild": "folge-027.jpg",
+  "bytes": 2443437,
+  "dauer": 305,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 26,
   "titel": "Woher kommt der Klammeraffe?",
   "kurz": "Vom Weinhändler in Florenz bis zur ersten Mail: die lange Reise des At Zeichens.",
