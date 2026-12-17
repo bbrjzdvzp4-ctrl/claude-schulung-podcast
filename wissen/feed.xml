@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Woher kommt der Klammeraffe?</title>
+   <description><![CDATA[<p>Vom Weinhändler in Florenz bis zur ersten Mail: die lange Reise des At Zeichens.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Vom Weinhändler in Florenz bis zur ersten Mail: die lange Reise des At Zeichens.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-026.mp3" length="2528493" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-026</guid>
+   <pubDate>Thu, 17 Dec 2026 13:06:30 +0000</pubDate>
+   <itunes:duration>5:16</itunes:duration>
+   <itunes:episode>26</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-026.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Wie schlafen Delfine, ohne zu ertrinken?</title>
    <description><![CDATA[<p>Eine Gehirnhälfte schläft, die andere hält Wache: der verblüffende Schlaftrick der Delfine.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Eine Gehirnhälfte schläft, die andere hält Wache: der verblüffende Schlaftrick der Delfine.</itunes:summary>
