@@ -1,5 +1,18 @@
 [
  {
+  "nr": 25,
+  "titel": "Wie schlafen Delfine, ohne zu ertrinken?",
+  "kurz": "Eine Gehirnhälfte schläft, die andere hält Wache: der verblüffende Schlaftrick der Delfine.",
+  "gebiet": "natur",
+  "datum": "2026-12-17",
+  "pub": "Thu, 17 Dec 2026 13:05:40 +0000",
+  "datei": "folge-025.mp3",
+  "bild": "folge-025.jpg",
+  "bytes": 2453997,
+  "dauer": 307,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 24,
   "titel": "Wer löste das Rätsel des Längengrads?",
   "kurz": "Wie ein gelernter Tischler mit einer Uhr das größte Problem der Seefahrt löste.",
