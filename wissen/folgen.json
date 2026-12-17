@@ -1,5 +1,18 @@
 [
  {
+  "nr": 22,
+  "titel": "Warum hat der Saturn Ringe?",
+  "kurz": "Milliarden Eisbrocken, hauchdünn verteilt: woher die Ringe des Saturn kommen und warum sie nicht ewig bleiben.",
+  "gebiet": "weltraum",
+  "datum": "2026-12-17",
+  "pub": "Thu, 17 Dec 2026 12:54:43 +0000",
+  "datei": "folge-022.mp3",
+  "bild": "folge-022.jpg",
+  "bytes": 2311917,
+  "dauer": 289,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 21,
   "titel": "Warum hat Island so viele Vulkane?",
   "kurz": "Wie auseinanderdriftende Platten und ein heißer Fleck in der Tiefe eine ganze Insel gebaut haben.",
