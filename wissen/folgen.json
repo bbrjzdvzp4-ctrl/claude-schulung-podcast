@@ -1,5 +1,18 @@
 [
  {
+  "nr": 29,
+  "titel": "Wie kommt Farbe ins Feuerwerk?",
+  "kurz": "Von platzendem Bambus in China bis zu leuchtenden Metallen am Silvesterhimmel.",
+  "gebiet": "kultur",
+  "datum": "2026-12-17",
+  "pub": "Thu, 17 Dec 2026 13:10:24 +0000",
+  "datei": "folge-029.mp3",
+  "bild": "folge-029.jpg",
+  "bytes": 2522349,
+  "dauer": 315,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 28,
   "titel": "Was war dran am Tulpenfieber?",
   "kurz": "Wie Blumenzwiebeln ein Vermögen kosteten, und warum die berühmte Legende nur halb stimmt.",
