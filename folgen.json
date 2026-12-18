@@ -1,5 +1,17 @@
 [
  {
+  "nr": 27,
+  "titel": "Diktieren in jedem Programm",
+  "kurz": "Mit Quick Write hältst du eine Taste und sprichst, und Claude schreibt in fast jedes Programm auf deinem Rechner. Dazu: Antworten per Sprachbefehl entwerfen lassen, Grenzen und Datenschutz.",
+  "datum": "2026-12-18",
+  "datei": "folge-27.mp3",
+  "fassung": 1,
+  "bytes": 3893229,
+  "dauer": 487,
+  "uebung": "Am Ende hast du einen kleinen Spickzettel mit Sprachbefehlen, die du jeden Tag nutzt. Schritt eins: Aktualisiere Claude Desktop und schalte in den Einstellungen unter Quick write den Schalter Dictate anywhere ein. Schritt zwei: Öffne ein leeres Textdokument und diktiere eine erfundene Antwort an einen Handwerker. Sprich ruhig mit Verbesserungen und schau, ob Deutsch sauber ankommt. Schritt drei: Hinterlege fünf eigene Wörter, die Claude sicher erkennen soll, etwa aus deinen Excel-Werkzeugen und deiner Werkstatt. Schritt vier: Markiere deinen Text, halte die zweite Tastenkombination und bitte um eine kürzere, freundlichere Fassung. Probiere zwei oder drei verschiedene Bitten aus. Schritt fünf: Schreib deine drei besten Sprachbefehle in eine Datei namens Sprachbefehle und leg sie in deinen Werkzeugkasten.",
+  "zusammenfassung": "Mit Quick Write hältst du eine Taste und diktierst in fast jedes Programm auf deinem Rechner. Mit einer zweiten Tastenkombination lässt du Claude Antworten entwerfen oder markierten Text umschreiben. Eine Liste mit deinen eigenen Fachwörtern macht das Diktat deutlich treffsicherer. Ins Terminal und in Passwortfelder schreibt Quick Write nicht, und alles ist noch Beta. Was du diktierst, geht an Anthropic, also nimmst du für echte Mieterdaten Platzhalter und liest vor dem Absenden gegen."
+ },
+ {
   "nr": 26,
   "titel": "Der Fernseher pausiert von selbst",
   "kurz": "Ein Radarsensor merkt, dass du vom Sofa aufstehst, und der Film hält an. Du planst das Projekt mit Claude vom Sensor bis zur Regel und hast am Ende einen fertigen Bauplan.",
