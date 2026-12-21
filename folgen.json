@@ -1,5 +1,17 @@
 [
  {
+  "nr": 28,
+  "titel": "Claude im Heimserver-Keller",
+  "kurz": "Claude Code arbeitet jetzt per Fernzugang direkt auf deinem Raspberry Pi. Was der Pi dafür braucht, wie Aufgaben weiterlaufen und wie du die Tür gut abschließt.",
+  "datum": "2026-12-21",
+  "datei": "folge-28.mp3",
+  "fassung": 1,
+  "bytes": 3975597,
+  "dauer": 497,
+  "uebung": "Am Ende hast du einen sicher eingerichteten Helfer im Keller und ein erstes Werkzeug, das jeden Abend läuft. Schritt eins: Prüfe, ob dein Pi die vierundsechzig Bit und vier Gigabyte hat. Frag Claude im Chat nach den zwei Befehlen, die dir das anzeigen. Schritt zwei: Lege auf dem Pi einen eigenen Benutzer für Claude an, ohne Administratorrechte, und richte für ihn die Anmeldung per Schlüssel ein. Lass dir jeden Befehl erklären, bevor du ihn eintippst. Schritt drei: Verbinde Claude Desktop mit diesem Benutzer und vergleiche dabei den Fingerabdruck. Schritt vier: Gib Claude die erste Aufgabe. Es soll ein kleines Skript schreiben, das jeden Abend den freien Speicherplatz und die Temperatur des Pi in eine Liste einträgt. Schritt fünf: Lass Claude einen Merkzettel im Ordner anlegen, auf dem steht, was es auf dem Pi darf und was nicht.",
+  "zusammenfassung": "Mit einer S-S-H-Sitzung arbeitet Claude Code direkt auf deinem Raspberry Pi, und du steuerst es bequem aus Claude Desktop. Dein Pi braucht ein Vierundsechzig-Bit-System, mindestens vier Gigabyte Arbeitsspeicher und einen bezahlten Tarif. Aufgaben laufen weiter, wenn du den Laptop zuklappst, stoppen aber beim Neustart des Pi oder wenn die Anmeldung abläuft. Ein eigener Benutzer ohne Administratorrechte, eine Anmeldung per Schlüssel und der geprüfte Fingerabdruck schließen die Tür ab. Auch auf dem eigenen Pi gehen deine Daten an Anthropic, also testest du dort nur mit erfundenen Daten."
+ },
+ {
   "nr": 27,
   "titel": "Diktieren in jedem Programm",
   "kurz": "Mit Quick Write hältst du eine Taste und sprichst, und Claude schreibt in fast jedes Programm auf deinem Rechner. Dazu: Antworten per Sprachbefehl entwerfen lassen, Grenzen und Datenschutz.",
