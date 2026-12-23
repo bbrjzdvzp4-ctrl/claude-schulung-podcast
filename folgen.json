@@ -1,5 +1,17 @@
 [
  {
+  "nr": 30,
+  "titel": "Druckteile mit 3D Builds",
+  "kurz": "Mit Claude 3D Builds beschreibst du ein Druckteil, statt es zu zeichnen, prüfst es mit dem Belastungstest und lädst die Druckdatei für deinen Bambu Lab A1 herunter.",
+  "datum": "2026-12-23",
+  "datei": "folge-30.mp3",
+  "fassung": 1,
+  "bytes": 4044333,
+  "dauer": 506,
+  "uebung": "Am Ende hast du eine gedruckte Wandhalterung und eine Beschreibungsvorlage für alle künftigen Teile. Schritt eins: Miss deinen Akkuschrauber oder ein anderes Werkzeug aus, das herumliegt. Notiere die Breite am Griff, die Tiefe und das Gewicht. Schritt zwei: Starte in Claude einen Chat und bitte um 3D Builds. Beschreibe Zweck, Maße, Material und deinen Drucker, genau wie der Profi. Schritt drei: Lass einen Belastungstest mit dem doppelten Gewicht laufen und lies, wo Claude Schwachstellen sieht. Schritt vier: Lass dir nur die Aufnahme für den Griff als kleinen Probestreifen bauen, drucke ihn und prüfe, ob das Werkzeug gut hineinpasst. Schritt fünf: Druck die ganze Halterung. Speichere deine Beschreibung als Vorlage in deinem Werkstatt-Projekt, mit Lücken für Zweck, Maße, Material und Drucker.",
+  "zusammenfassung": "Claude 3D Builds ist eine neue Beta für Pro, Max und Ultra, mit der du Druckteile beschreibst, statt sie zu zeichnen. Du änderst das Modell per Klick und Satz, misst nach und kannst jederzeit zu einer älteren Fassung zurück. Der Belastungstest ist nur eine Schätzung, deshalb testest du tragende Teile nach dem Druck selbst. Eine gute Beschreibung nennt Zweck, Maße, Material und Drucker, und ein kleiner Probestreifen spart dir Stunden. Für den Drucker lädst du eine Drei-M-F-Datei herunter und prüfst sie wie gewohnt in deinem Slicer."
+ },
+ {
   "nr": 29,
   "titel": "Die neuen Modelle im Test",
   "kurz": "Opus und Sonnet fünf Komma sechs sind da. Was sie besser können, wie du den Aufwand einstellst und wie du mit einem eigenen Testkoffer prüfst, ob ein neues Modell für deine Arbeit taugt.",
