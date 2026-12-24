@@ -1,5 +1,18 @@
 [
  {
+  "nr": 41,
+  "titel": "Warum heißt Grönland Grünland?",
+  "kurz": "Wie ein verbannter Wikinger der eisigsten Insel der Welt einen grünen Namen gab und was unter ihrem Eis verborgen liegt.",
+  "gebiet": "geografie",
+  "datum": "2026-12-24",
+  "pub": "Thu, 24 Dec 2026 13:12:03 +0000",
+  "datei": "folge-041.mp3",
+  "bild": "folge-041.jpg",
+  "bytes": 2730861,
+  "dauer": 341,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 40,
   "titel": "Warum zeigen Werbeuhren zehn nach zehn?",
   "kurz": "Warum Uhren in Anzeigen fast immer dieselbe Zeit zeigen und was ein Lächeln damit zu tun hat.",
