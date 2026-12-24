@@ -1,5 +1,18 @@
 [
  {
+  "nr": 38,
+  "titel": "Warum heißt der Dollar Dollar?",
+  "kurz": "Wie ein Silberfund in einem Tal im Erzgebirge der berühmtesten Währung der Welt ihren Namen gab.",
+  "gebiet": "wirtschaft",
+  "datum": "2026-12-24",
+  "pub": "Thu, 24 Dec 2026 13:06:37 +0000",
+  "datei": "folge-038.mp3",
+  "bild": "folge-038.jpg",
+  "bytes": 2656365,
+  "dauer": 332,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 37,
   "titel": "Warum bekommen wir Schluckauf?",
   "kurz": "Was Zwerchfell und Stimmritze beim Hicksen tun, welche Rätsel der Schluckauf der Forschung noch aufgibt und wer den längsten hatte.",
