@@ -1,5 +1,18 @@
 [
  {
+  "nr": 39,
+  "titel": "Woher kommt der Weihnachtsmann?",
+  "kurz": "Wie aus einem Bischof am Mittelmeer über Sinterklaas und New York der Mann im roten Mantel wurde, und was Limonade damit zu tun hat.",
+  "gebiet": "kultur",
+  "datum": "2026-12-24",
+  "pub": "Thu, 24 Dec 2026 13:08:20 +0000",
+  "datei": "folge-039.mp3",
+  "bild": "folge-039.jpg",
+  "bytes": 2616045,
+  "dauer": 327,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 38,
   "titel": "Warum heißt der Dollar Dollar?",
   "kurz": "Wie ein Silberfund in einem Tal im Erzgebirge der berühmtesten Währung der Welt ihren Namen gab.",

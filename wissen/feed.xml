@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Woher kommt der Weihnachtsmann?</title>
+   <description><![CDATA[<p>Wie aus einem Bischof am Mittelmeer über Sinterklaas und New York der Mann im roten Mantel wurde, und was Limonade damit zu tun hat.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Wie aus einem Bischof am Mittelmeer über Sinterklaas und New York der Mann im roten Mantel wurde, und was Limonade damit zu tun hat.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-039.mp3" length="2616045" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-039</guid>
+   <pubDate>Thu, 24 Dec 2026 13:08:20 +0000</pubDate>
+   <itunes:duration>5:27</itunes:duration>
+   <itunes:episode>39</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-039.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Warum heißt der Dollar Dollar?</title>
    <description><![CDATA[<p>Wie ein Silberfund in einem Tal im Erzgebirge der berühmtesten Währung der Welt ihren Namen gab.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Wie ein Silberfund in einem Tal im Erzgebirge der berühmtesten Währung der Welt ihren Namen gab.</itunes:summary>
