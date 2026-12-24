@@ -1,5 +1,18 @@
 [
  {
+  "nr": 33,
+  "titel": "Wie funktioniert ein Reißverschluss?",
+  "kurz": "Wie hunderte kleine Zähne und ein raffinierter Schieber deine Jacke in einer Sekunde schließen, und wer das erfunden hat.",
+  "gebiet": "technik",
+  "datum": "2026-12-24",
+  "pub": "Thu, 24 Dec 2026 12:57:21 +0000",
+  "datei": "folge-033.mp3",
+  "bild": "folge-033.jpg",
+  "bytes": 2699757,
+  "dauer": 337,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 32,
   "titel": "Warum funkeln die Sterne?",
   "kurz": "Warum Sterne am Nachthimmel flackern, Planeten aber ruhig leuchten, und was unsere Luft damit zu tun hat.",

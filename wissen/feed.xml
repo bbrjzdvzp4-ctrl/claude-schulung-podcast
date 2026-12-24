@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Wie funktioniert ein Reißverschluss?</title>
+   <description><![CDATA[<p>Wie hunderte kleine Zähne und ein raffinierter Schieber deine Jacke in einer Sekunde schließen, und wer das erfunden hat.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Wie hunderte kleine Zähne und ein raffinierter Schieber deine Jacke in einer Sekunde schließen, und wer das erfunden hat.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-033.mp3" length="2699757" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-033</guid>
+   <pubDate>Thu, 24 Dec 2026 12:57:21 +0000</pubDate>
+   <itunes:duration>5:37</itunes:duration>
+   <itunes:episode>33</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-033.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Warum funkeln die Sterne?</title>
    <description><![CDATA[<p>Warum Sterne am Nachthimmel flackern, Planeten aber ruhig leuchten, und was unsere Luft damit zu tun hat.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Warum Sterne am Nachthimmel flackern, Planeten aber ruhig leuchten, und was unsere Luft damit zu tun hat.</itunes:summary>
