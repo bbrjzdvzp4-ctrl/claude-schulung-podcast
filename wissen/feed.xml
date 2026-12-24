@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Warum funkeln die Sterne?</title>
+   <description><![CDATA[<p>Warum Sterne am Nachthimmel flackern, Planeten aber ruhig leuchten, und was unsere Luft damit zu tun hat.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Warum Sterne am Nachthimmel flackern, Planeten aber ruhig leuchten, und was unsere Luft damit zu tun hat.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-032.mp3" length="2594349" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-032</guid>
+   <pubDate>Thu, 24 Dec 2026 12:55:18 +0000</pubDate>
+   <itunes:duration>5:24</itunes:duration>
+   <itunes:episode>32</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-032.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Warum gibt es Zeitzonen?</title>
    <description><![CDATA[<p>Wie die Eisenbahn die Uhren der Welt durcheinanderbrachte und Samoa einen ganzen Freitag verlor.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Wie die Eisenbahn die Uhren der Welt durcheinanderbrachte und Samoa einen ganzen Freitag verlor.</itunes:summary>
