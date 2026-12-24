@@ -1,5 +1,18 @@
 [
  {
+  "nr": 34,
+  "titel": "Brachte der Alte Fritz die Kartoffel?",
+  "kurz": "Was am Kartoffelbefehl Friedrichs des Großen dran ist, welche Legenden sich darum ranken und warum auf seinem Grab Kartoffeln liegen.",
+  "gebiet": "geschichte",
+  "datum": "2026-12-24",
+  "pub": "Thu, 24 Dec 2026 12:59:13 +0000",
+  "datei": "folge-034.mp3",
+  "bild": "folge-034.jpg",
+  "bytes": 2727597,
+  "dauer": 341,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 33,
   "titel": "Wie funktioniert ein Reißverschluss?",
   "kurz": "Wie hunderte kleine Zähne und ein raffinierter Schieber deine Jacke in einer Sekunde schließen, und wer das erfunden hat.",
