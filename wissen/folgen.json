@@ -1,5 +1,18 @@
 [
  {
+  "nr": 37,
+  "titel": "Warum bekommen wir Schluckauf?",
+  "kurz": "Was Zwerchfell und Stimmritze beim Hicksen tun, welche Rätsel der Schluckauf der Forschung noch aufgibt und wer den längsten hatte.",
+  "gebiet": "koerper",
+  "datum": "2026-12-24",
+  "pub": "Thu, 24 Dec 2026 13:04:49 +0000",
+  "datei": "folge-037.mp3",
+  "bild": "folge-037.jpg",
+  "bytes": 2663661,
+  "dauer": 333,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 36,
   "titel": "Woher kommt das Wort Weihnachten?",
   "kurz": "Warum das Fest nach heiligen Nächten heißt, warum wir frohe Weihnachten sagen und wie andere Sprachen es nennen.",
