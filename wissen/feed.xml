@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Wie leuchten Glühwürmchen?</title>
+   <description><![CDATA[<p>Wie kleine Käfer mit einer chemischen Reaktion kaltes Licht erzeugen und was sie sich damit in der Nacht mitteilen.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Wie kleine Käfer mit einer chemischen Reaktion kaltes Licht erzeugen und was sie sich damit in der Nacht mitteilen.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-035.mp3" length="2683629" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-035</guid>
+   <pubDate>Thu, 24 Dec 2026 13:01:15 +0000</pubDate>
+   <itunes:duration>5:35</itunes:duration>
+   <itunes:episode>35</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-035.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Brachte der Alte Fritz die Kartoffel?</title>
    <description><![CDATA[<p>Was am Kartoffelbefehl Friedrichs des Großen dran ist, welche Legenden sich darum ranken und warum auf seinem Grab Kartoffeln liegen.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Was am Kartoffelbefehl Friedrichs des Großen dran ist, welche Legenden sich darum ranken und warum auf seinem Grab Kartoffeln liegen.</itunes:summary>

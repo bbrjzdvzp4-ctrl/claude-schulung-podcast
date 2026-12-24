@@ -1,5 +1,18 @@
 [
  {
+  "nr": 35,
+  "titel": "Wie leuchten Glühwürmchen?",
+  "kurz": "Wie kleine Käfer mit einer chemischen Reaktion kaltes Licht erzeugen und was sie sich damit in der Nacht mitteilen.",
+  "gebiet": "natur",
+  "datum": "2026-12-24",
+  "pub": "Thu, 24 Dec 2026 13:01:15 +0000",
+  "datei": "folge-035.mp3",
+  "bild": "folge-035.jpg",
+  "bytes": 2683629,
+  "dauer": 335,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 34,
   "titel": "Brachte der Alte Fritz die Kartoffel?",
   "kurz": "Was am Kartoffelbefehl Friedrichs des Großen dran ist, welche Legenden sich darum ranken und warum auf seinem Grab Kartoffeln liegen.",
