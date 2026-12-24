@@ -1,5 +1,18 @@
 [
  {
+  "nr": 40,
+  "titel": "Warum zeigen Werbeuhren zehn nach zehn?",
+  "kurz": "Warum Uhren in Anzeigen fast immer dieselbe Zeit zeigen und was ein Lächeln damit zu tun hat.",
+  "gebiet": "kurioses",
+  "datum": "2026-12-24",
+  "pub": "Thu, 24 Dec 2026 13:10:08 +0000",
+  "datei": "folge-040.mp3",
+  "bild": "folge-040.jpg",
+  "bytes": 2567853,
+  "dauer": 321,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 39,
   "titel": "Woher kommt der Weihnachtsmann?",
   "kurz": "Wie aus einem Bischof am Mittelmeer über Sinterklaas und New York der Mann im roten Mantel wurde, und was Limonade damit zu tun hat.",
