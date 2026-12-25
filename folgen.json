@@ -1,5 +1,17 @@
 [
  {
+  "nr": 31,
+  "titel": "Werkzeuge als eigenes Programm",
+  "kurz": "Wie du ein selbst gebautes Artefakt aus Claude mit Install as app als Programm auf Windows oder Mac legst, welche drei Stufen von Rechten es gibt und wie du sie sparsam vergibst.",
+  "datum": "2026-12-25",
+  "datei": "folge-31.mp3",
+  "fassung": 1,
+  "bytes": 3799917,
+  "dauer": 475,
+  "uebung": "Am Ende hast du dein erstes eigenes Programm aus Claude auf dem Rechner. Schritt eins: Öffne die Desktop-App von Claude und prüfe, ob sie auf dem neuesten Stand ist. Schritt zwei: Bitte Claude um einen kleinen Filament-Rechner als Artefakt. Er soll Gewicht in Gramm und den Preis pro Rolle nehmen und die Kosten des Drucks anzeigen. Schritt drei: Probiere ihn im Chat mit erfundenen Werten aus, zum Beispiel einem Druck mit achtzig Gramm. Schritt vier: Klick auf den Titel des Artefakts, wähle Install as app und bestätige. Starte die App aus dem Startmenü und gib ihr zunächst keine zusätzlichen Rechte. Schritt fünf: Lass Claude eine kleine Änderung einbauen, zum Beispiel einen Knopf für den Strompreis. Achte darauf, dass Claude danach wieder nach Rechten fragt.",
+  "zusammenfassung": "Mit Install as app wird ein Artefakt zu einem eigenen Programm mit Fenster und Symbol auf Windows oder Mac. Du brauchst dafür die Desktop-App von Claude, musst online sein, und Anfragen der App zählen zu deinem Kontingent. Es gibt drei Stufen von Rechten, vom Standard über App-Rechte bis zum vollen Zugriff auf den Rechner. Jede Erlaubnis gilt nur für eine Fassung, deshalb fragt Claude nach jeder Änderung neu. Gib nur so viele Rechte wie nötig und halte echte Mieterdaten aus deinen Apps heraus."
+ },
+ {
   "nr": 30,
   "titel": "Druckteile mit 3D Builds",
   "kurz": "Mit Claude 3D Builds beschreibst du ein Druckteil, statt es zu zeichnen, prüfst es mit dem Belastungstest und lädst die Druckdatei für deinen Bambu Lab A1 herunter.",
