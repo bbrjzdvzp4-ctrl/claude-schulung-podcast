@@ -1,5 +1,17 @@
 [
  {
+  "nr": 32,
+  "titel": "Claude schaut deinem Drucker zu",
+  "kurz": "Ein offenes Projekt lässt Claude deinen Bambu Lab A1 beim Drucken beobachten. Du erfährst, was der Aufpasser sieht, wo das Schloss hingehört und wie du fremde Projekte vorher prüfst.",
+  "datum": "2026-12-28",
+  "datei": "folge-32.mp3",
+  "fassung": 1,
+  "bytes": 4017261,
+  "dauer": 502,
+  "uebung": "Am Ende hast du eine Rechteliste für deinen Drucker, und die kannst du für jedes fremde Projekt wiederverwenden. Schritt eins: Schau am Bildschirm deines Druckers in die Einstellungen und prüfe, ob der Entwicklermodus aus ist. Schritt zwei: Such auf GitHub nach Bambu MCP von synman. Gib Claude die Adresse und bitte um eine Prüfung, ohne etwas zu installieren. Frag nach offenen Türen, nach Kennwörtern und danach, welche Daten dein Haus verlassen. Schritt drei: Lass dir alle Werkzeuge in drei Gruppen sortieren, nämlich erlauben, nachfragen und verbieten. Schritt vier: Lies die Liste selbst durch und verschiebe, was dir nicht gefällt. Speichere sie als Vorlage in deinem Werkstatt-Projekt. Schritt fünf ist freiwillig: Richte das Projekt mit Claude Code auf dem Pi ein, mit genau diesen Regeln und einem eigenen Kennwort. Teste es an einem kurzen Druck, während du danebenstehst.",
+  "zusammenfassung": "Mit Bambu MCP kann Claude deinen Drucker im Heimnetz beobachten und dir sagen, wie es dem Druck geht. Der eingebaute Wächter meldet nur, er stoppt nichts und ruft dich auch nicht an. Ein echtes Schloss sitzt am Drucker und in den Regeln von Claude Code, nicht im guten Willen des Programms. Lesen ist frei, Schalten braucht eine Freigabe, und das gilt für Claude wie für die Heizungsfirma. Vor jedem fremden Projekt fragst du, wer dahintersteckt, ob es gepflegt wird und was dein Haus verlässt."
+ },
+ {
   "nr": 31,
   "titel": "Werkzeuge als eigenes Programm",
   "kurz": "Wie du ein selbst gebautes Artefakt aus Claude mit Install as app als Programm auf Windows oder Mac legst, welche drei Stufen von Rechten es gibt und wie du sie sparsam vergibst.",
