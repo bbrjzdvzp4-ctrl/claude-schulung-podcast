@@ -1,5 +1,17 @@
 [
  {
+  "nr": 33,
+  "titel": "Tabellen, die mitdenken",
+  "kurz": "Mit Claude Sheets arbeiten du und Claude in derselben Tabelle. Du erfährst, wie daraus eine saubere Auftragsliste wird, wie du die Zahlen prüfst und wann Excel die bessere Wahl bleibt.",
+  "datum": "2026-12-29",
+  "datei": "folge-33.mp3",
+  "fassung": 1,
+  "bytes": 3863853,
+  "dauer": 483,
+  "uebung": "Am Ende hast du eine Auftragsliste, die du als Vorlage behältst. Schritt eins: Bitte Claude im Chat um eine Tabelle in Claude Sheets, mit acht erfundenen Aufträgen für den Rosenhof. Nenn die Spalten Objekt, Gewerk, Auftragsdatum, Stand und nächster Schritt. Schritt zwei: Lass für den Stand eine Auswahlliste anlegen und alles rot färben, was älter als dreißig Tage und nicht erledigt ist. Schritt drei: Lass auf einem zweiten Blatt auswerten, wie viele Aufträge in welchem Stand sind. Schritt vier: Mach die Gegenprobe. Zähl selbst nach, ändere dann einen Stand und schau, ob sich die Auswertung mitbewegt. Schritt fünf: Exportiere die Tabelle als Excel-Datei und öffne sie in Excel. Notiere, was gut ankommt und was nicht. Dann weißt du für die Zukunft, welche Liste wohin gehört.",
+  "zusammenfassung": "In Claude Sheets arbeiten du und Claude in denselben Zellen, und die Tabelle bleibt lebendig, statt als Datei zu enden. Formeln und Farbregeln beschreibst du in normalen Worten und nimmst den Vorschlag an oder verwirfst ihn. Eingabe und Auswertung gehören auf getrennte Blätter, und eine Auswahlliste hält den Stand sauber. Vertrau keiner Zahl ohne Gegenprobe von Hand, auch wenn die Tabelle noch so ordentlich aussieht. Makros, Drucklayout und gemeinsame Firmendateien bleiben in Excel, und echte Mieterdaten bleiben draußen."
+ },
+ {
   "nr": 32,
   "titel": "Claude schaut deinem Drucker zu",
   "kurz": "Ein offenes Projekt lässt Claude deinen Bambu Lab A1 beim Drucken beobachten. Du erfährst, was der Aufpasser sieht, wo das Schloss hingehört und wie du fremde Projekte vorher prüfst.",
