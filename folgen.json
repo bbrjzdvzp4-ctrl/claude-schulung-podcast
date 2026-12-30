@@ -1,5 +1,17 @@
 [
  {
+  "nr": 34,
+  "titel": "Eigene KI im Keller",
+  "kurz": "Ein kleines lokales Modell läuft auf dem Raspberry Pi, ganz ohne Internet. Du erfährst, was es kann, wo es scheitert und wie Claude und die Keller-KI sich die Arbeit teilen.",
+  "datum": "2026-12-30",
+  "datei": "folge-34.mp3",
+  "fassung": 1,
+  "bytes": 3682605,
+  "dauer": 460,
+  "uebung": "Am Ende hast du einen kleinen Sortierer, der ohne Internet arbeitet, und einen Test, den du für jedes neue Modell wiederverwendest. Schritt eins: Lass Claude Code prüfen, wie viel Arbeitsspeicher und Platz dein Pi frei hat und ob ein Modell mit zwei Milliarden Parametern passt. Schritt zwei: Installiere Ollama nach der Anleitung des Anbieters, schalte die Cloud-Funktion ab und lade das kleine Modell. Schritt drei: Lass Claude zwanzig erfundene Meldungen aus einem erfundenen Haus schreiben, jede mit der richtigen Antwort. Schritt vier: Lass dir ein Skript bauen, das jede Meldung an das Modell schickt und die Treffer zählt. Schritt fünf: Zieh das Netzwerkkabel oder schalte das WLAN am Pi aus und starte den Test noch einmal direkt am Gerät. Läuft er durch, weißt du sicher, dass alles im Keller bleibt.",
+  "zusammenfassung": "Ein lokales Modell rechnet komplett auf deinem Gerät, und auf einen Raspberry Pi passt nur ein sehr kleines. Ollama spielt diese Modelle ab, aber alles mit dem Wort cloud im Namen läuft auf fremden Servern. Gib dem kleinen Modell enge Aufgaben mit festen Antworten, und lass das Rechnen einem Skript. Claude baut das Werkzeug mit erfundenen Beispielen, und das lokale Modell erledigt die tägliche Arbeit. Miss die Trefferquote mit zwanzig Testfällen, bevor du dem Ergebnis vertraust."
+ },
+ {
   "nr": 33,
   "titel": "Tabellen, die mitdenken",
   "kurz": "Mit Claude Sheets arbeiten du und Claude in derselben Tabelle. Du erfährst, wie daraus eine saubere Auftragsliste wird, wie du die Zahlen prüfst und wann Excel die bessere Wahl bleibt.",
