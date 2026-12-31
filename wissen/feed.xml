@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Was geschah im Jahr ohne Sommer?</title>
+   <description><![CDATA[<p>Wie ein Vulkan in Asien Europa den Sommer nahm und nebenbei Frankenstein zur Welt brachte.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Wie ein Vulkan in Asien Europa den Sommer nahm und nebenbei Frankenstein zur Welt brachte.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-045.mp3" length="2632365" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-045</guid>
+   <pubDate>Thu, 31 Dec 2026 13:01:35 +0000</pubDate>
+   <itunes:duration>5:29</itunes:duration>
+   <itunes:episode>45</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-045.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Was verrät der Strichcode?</title>
    <description><![CDATA[<p>Wie aus Linien im Sand das Muster wurde, das an jeder Kasse piept, und was wirklich darin steht.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Wie aus Linien im Sand das Muster wurde, das an jeder Kasse piept, und was wirklich darin steht.</itunes:summary>

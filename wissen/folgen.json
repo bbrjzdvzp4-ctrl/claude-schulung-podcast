@@ -1,5 +1,18 @@
 [
  {
+  "nr": 45,
+  "titel": "Was geschah im Jahr ohne Sommer?",
+  "kurz": "Wie ein Vulkan in Asien Europa den Sommer nahm und nebenbei Frankenstein zur Welt brachte.",
+  "gebiet": "geschichte",
+  "datum": "2026-12-31",
+  "pub": "Thu, 31 Dec 2026 13:01:35 +0000",
+  "datei": "folge-045.mp3",
+  "bild": "folge-045.jpg",
+  "bytes": 2632365,
+  "dauer": 329,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 44,
   "titel": "Was verrät der Strichcode?",
   "kurz": "Wie aus Linien im Sand das Muster wurde, das an jeder Kasse piept, und was wirklich darin steht.",
