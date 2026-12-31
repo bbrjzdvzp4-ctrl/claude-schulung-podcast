@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Wie veränderte der Container die Welt?</title>
+   <description><![CDATA[<p>Wie ein ungeduldiger Fuhrunternehmer mit einer Blechkiste den Welthandel umkrempelte.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Wie ein ungeduldiger Fuhrunternehmer mit einer Blechkiste den Welthandel umkrempelte.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-048.mp3" length="2576877" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-048</guid>
+   <pubDate>Thu, 31 Dec 2026 13:04:18 +0000</pubDate>
+   <itunes:duration>5:22</itunes:duration>
+   <itunes:episode>48</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-048.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Warum klingt die eigene Stimme fremd?</title>
    <description><![CDATA[<p>Warum dich deine Sprachnachrichten erschrecken und was dein Schädel damit zu tun hat.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Warum dich deine Sprachnachrichten erschrecken und was dein Schädel damit zu tun hat.</itunes:summary>

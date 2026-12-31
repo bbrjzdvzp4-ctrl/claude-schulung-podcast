@@ -1,5 +1,18 @@
 [
  {
+  "nr": 48,
+  "titel": "Wie veränderte der Container die Welt?",
+  "kurz": "Wie ein ungeduldiger Fuhrunternehmer mit einer Blechkiste den Welthandel umkrempelte.",
+  "gebiet": "wirtschaft",
+  "datum": "2026-12-31",
+  "pub": "Thu, 31 Dec 2026 13:04:18 +0000",
+  "datei": "folge-048.mp3",
+  "bild": "folge-048.jpg",
+  "bytes": 2576877,
+  "dauer": 322,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 47,
   "titel": "Warum klingt die eigene Stimme fremd?",
   "kurz": "Warum dich deine Sprachnachrichten erschrecken und was dein Schädel damit zu tun hat.",
