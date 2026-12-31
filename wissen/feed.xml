@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Wie überrollte Sirup eine ganze Stadt?</title>
+   <description><![CDATA[<p>Boston im Januar 1919: Warum eine Welle aus Melasse schneller war als jeder Fußgänger.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Boston im Januar 1919: Warum eine Welle aus Melasse schneller war als jeder Fußgänger.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-050.mp3" length="2503725" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-050</guid>
+   <pubDate>Thu, 31 Dec 2026 13:05:55 +0000</pubDate>
+   <itunes:duration>5:13</itunes:duration>
+   <itunes:episode>50</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-050.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Warum lächelt auf alten Fotos niemand?</title>
    <description><![CDATA[<p>Lange Belichtung, strenge Sitten und eine billige Kamera: wie das Lächeln aufs Foto kam.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Lange Belichtung, strenge Sitten und eine billige Kamera: wie das Lächeln aufs Foto kam.</itunes:summary>

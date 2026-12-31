@@ -1,5 +1,18 @@
 [
  {
+  "nr": 50,
+  "titel": "Wie überrollte Sirup eine ganze Stadt?",
+  "kurz": "Boston im Januar 1919: Warum eine Welle aus Melasse schneller war als jeder Fußgänger.",
+  "gebiet": "kurioses",
+  "datum": "2026-12-31",
+  "pub": "Thu, 31 Dec 2026 13:05:55 +0000",
+  "datei": "folge-050.mp3",
+  "bild": "folge-050.jpg",
+  "bytes": 2503725,
+  "dauer": 313,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 49,
   "titel": "Warum lächelt auf alten Fotos niemand?",
   "kurz": "Lange Belichtung, strenge Sitten und eine billige Kamera: wie das Lächeln aufs Foto kam.",
