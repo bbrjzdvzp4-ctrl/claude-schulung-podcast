@@ -1,5 +1,18 @@
 [
  {
+  "nr": 43,
+  "titel": "Warum ist Pluto kein Planet mehr?",
+  "kurz": "Wie ein kleiner Eisbrocken seinen Titel verlor und wer am Ende doch noch zu ihm geflogen ist.",
+  "gebiet": "weltraum",
+  "datum": "2026-12-31",
+  "pub": "Thu, 31 Dec 2026 12:57:00 +0000",
+  "datei": "folge-043.mp3",
+  "bild": "folge-043.jpg",
+  "bytes": 2684589,
+  "dauer": 336,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 42,
   "titel": "Warum wünschen wir einen guten Rutsch?",
   "kurz": "Was hinter dem beliebtesten Silvestergruß steckt und warum er wahrscheinlich von einer Reise erzählt.",
