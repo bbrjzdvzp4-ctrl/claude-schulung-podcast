@@ -14,6 +14,18 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Was verrät der Strichcode?</title>
+   <description><![CDATA[<p>Wie aus Linien im Sand das Muster wurde, das an jeder Kasse piept, und was wirklich darin steht.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
+   <itunes:summary>Wie aus Linien im Sand das Muster wurde, das an jeder Kasse piept, und was wirklich darin steht.</itunes:summary>
+   <enclosure url="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-044.mp3" length="2401197" type="audio/mpeg"/>
+   <guid isPermaLink="false">fuenf-minuten-wissen-044</guid>
+   <pubDate>Thu, 31 Dec 2026 12:59:28 +0000</pubDate>
+   <itunes:duration>5:00</itunes:duration>
+   <itunes:episode>44</itunes:episode>
+   <itunes:image href="https://bbrjzdvzp4-ctrl.github.io/claude-schulung-podcast/wissen/folgen/folge-044.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Warum ist Pluto kein Planet mehr?</title>
    <description><![CDATA[<p>Wie ein kleiner Eisbrocken seinen Titel verlor und wer am Ende doch noch zu ihm geflogen ist.</p><p>Diese Folge wurde mit KI erstellt (Text: Claude, Stimme: Google Gemini).</p>]]></description>
    <itunes:summary>Wie ein kleiner Eisbrocken seinen Titel verlor und wer am Ende doch noch zu ihm geflogen ist.</itunes:summary>
