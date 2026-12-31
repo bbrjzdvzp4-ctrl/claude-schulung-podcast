@@ -1,5 +1,18 @@
 [
  {
+  "nr": 47,
+  "titel": "Warum klingt die eigene Stimme fremd?",
+  "kurz": "Warum dich deine Sprachnachrichten erschrecken und was dein Schädel damit zu tun hat.",
+  "gebiet": "koerper",
+  "datum": "2026-12-31",
+  "pub": "Thu, 31 Dec 2026 13:03:29 +0000",
+  "datei": "folge-047.mp3",
+  "bild": "folge-047.jpg",
+  "bytes": 2411565,
+  "dauer": 301,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 46,
   "titel": "Warum haben Zebras Streifen?",
   "kurz": "Tarnung, Klimaanlage oder Fliegenschutz: was Pferde im Zebramantel über das auffälligste Fell der Welt verraten.",
