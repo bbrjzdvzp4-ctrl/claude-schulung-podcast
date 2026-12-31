@@ -1,5 +1,18 @@
 [
  {
+  "nr": 51,
+  "titel": "Welcher Berg ist wirklich der höchste?",
+  "kurz": "Mount Everest, Mauna Kea oder Chimborazo: Es kommt darauf an, wo man das Maßband anlegt.",
+  "gebiet": "geografie",
+  "datum": "2026-12-31",
+  "pub": "Thu, 31 Dec 2026 13:06:42 +0000",
+  "datei": "folge-051.mp3",
+  "bild": "folge-051.jpg",
+  "bytes": 2541933,
+  "dauer": 318,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 50,
   "titel": "Wie überrollte Sirup eine ganze Stadt?",
   "kurz": "Boston im Januar 1919: Warum eine Welle aus Melasse schneller war als jeder Fußgänger.",
