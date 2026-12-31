@@ -1,5 +1,18 @@
 [
  {
+  "nr": 42,
+  "titel": "Warum wünschen wir einen guten Rutsch?",
+  "kurz": "Was hinter dem beliebtesten Silvestergruß steckt und warum er wahrscheinlich von einer Reise erzählt.",
+  "gebiet": "sprache",
+  "datum": "2026-12-31",
+  "pub": "Thu, 31 Dec 2026 12:55:11 +0000",
+  "datei": "folge-042.mp3",
+  "bild": "folge-042.jpg",
+  "bytes": 2527917,
+  "dauer": 316,
+  "modell": "gemini-3.8-flash-tts"
+ },
+ {
   "nr": 41,
   "titel": "Warum heißt Grönland Grünland?",
   "kurz": "Wie ein verbannter Wikinger der eisigsten Insel der Welt einen grünen Namen gab und was unter ihrem Eis verborgen liegt.",
