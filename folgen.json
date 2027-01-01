@@ -1,5 +1,17 @@
 [
  {
+  "nr": 35,
+  "titel": "Chats in Projekte aufräumen",
+  "kurz": "Fertige Chats lassen sich jetzt in Projekte verschieben, aber nicht immer zurück. Du erfährst, was beim Umzug passiert und wie du eine Ordnung für Büro und Werkstatt findest, die hält.",
+  "datum": "2027-01-01",
+  "datei": "folge-35.mp3",
+  "fassung": 1,
+  "bytes": 3817389,
+  "dauer": 477,
+  "uebung": "Am Ende hast du eine feste Ordnung und einen Spickzettel, der sie erklärt. Schritt eins: Schreib deine letzten zwanzig Chats mit je einem Stichwort auf und lass alle echten Namen weg. Schritt zwei: Gib Claude die Liste und bitte um höchstens fünf Projekte, sortiert nach Zweck. Zu jedem soll Claude drei Sätze Anweisung vorschlagen. Schritt drei: Streich, was dir nicht gefällt, und leg die Projekte an. Schritt vier: Verschiebe zuerst nur einen einzigen, unwichtigen Chat und schau dir genau an, was passiert. Danach ziehst du die um, an denen du wirklich weiterarbeitest. Schritt fünf: Lass dir eine kurze Ordnungsregel schreiben, mit Projekten, Namensmuster und dem Umgang mit dem Rest. Speichere sie als Notiz.",
+  "zusammenfassung": "Fertige Chats lassen sich jetzt in ein Projekt verschieben, und alle Nachrichten und Dateien ziehen mit um. In der neuen Art von Projekten ist das eine Einbahnstraße, also probierst du es zuerst mit einem unwichtigen Chat. Sortiere nach Zweck und nicht nach Form, und verzichte auf ein Projekt für Sonstiges. Zieh nur um, woran du weiterarbeitest, und hebe vom Rest höchstens das Ergebnis auf. Ein klarer Name und der Start im richtigen Projekt ersparen dir das nächste große Aufräumen."
+ },
+ {
   "nr": 34,
   "titel": "Eigene KI im Keller",
   "kurz": "Ein kleines lokales Modell läuft auf dem Raspberry Pi, ganz ohne Internet. Du erfährst, was es kann, wo es scheitert und wie Claude und die Keller-KI sich die Arbeit teilen.",
